@@ -1,0 +1,1806 @@
+{
+  "Mission": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "SOUTH VAN NESS AVE"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-20",
+      "block": "CESAR CHAVEZ ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "post_abatement_inspection",
+      "detail": "Post abatement inspection: Sidewalk in front of property",
+      "date": "2026-05-08",
+      "block": "12TH ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-14",
+      "block": "MINNA ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-06-19",
+      "block": "MISSION ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-06-08",
+      "block": "SOUTH VAN NESS AVE"
+    }
+  ],
+  "South of Market": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "TANDANG SORA"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-18",
+      "block": "MINNA ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "BRANNAN ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Mobile storage container",
+      "date": "2026-05-29",
+      "block": "NATOMA ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-15",
+      "block": "TOWNSEND ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-06-02",
+      "block": "COLUMBIA SQUARE ST"
+    }
+  ],
+  "Tenderloin": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "LEAVENWORTH ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-17",
+      "block": "ELLIS ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "CEDAR ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Mobile storage container",
+      "date": "2026-05-02",
+      "block": "HYDE ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-13",
+      "block": "LEAVENWORTH ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Bicycle parking sharing complaint",
+      "date": "2026-06-08",
+      "block": "OFARRELL ST"
+    }
+  ],
+  "Bayview Hunters Point": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "BAY VIEW ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-20",
+      "block": "KEITH ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "SELBY ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Mobile storage container",
+      "date": "2026-05-07",
+      "block": "HUDSON AVE"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-20",
+      "block": "JENNINGS ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-06-15",
+      "block": "QUESADA AVE"
+    }
+  ],
+  "Nob Hill": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "FRANK NORRIS ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-18",
+      "block": "POLK ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "JONES ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Parking curb management customer callback",
+      "date": "2026-06-13",
+      "block": "POST ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-18",
+      "block": "CLAY ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction materials",
+      "date": "2026-05-26",
+      "block": "POLK ST"
+    }
+  ],
+  "Hayes Valley": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "IVY ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-20",
+      "block": "PAGE ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "FULTON ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Mobile storage container",
+      "date": "2026-04-28",
+      "block": "LAGUNA ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-18",
+      "block": "IVY ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-06-10",
+      "block": "PAGE ST"
+    }
+  ],
+  "Castro/Upper Market": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "MARKET ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "14TH ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Parking curb management customer callback",
+      "date": "2026-06-04",
+      "block": "18TH ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-20",
+      "block": "CORBETT AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-06-20",
+      "block": "MARKET ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-06-13",
+      "block": "NOE ST"
+    }
+  ],
+  "Sunset/Parkside": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "20TH AVE"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "20TH AVE"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-20",
+      "block": "JUDAH ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction materials",
+      "date": "2026-06-02",
+      "block": "34TH AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-05-04",
+      "block": "GREAT HWY"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Bicycle parking sharing complaint",
+      "date": "2026-06-18",
+      "block": "25TH AVE"
+    }
+  ],
+  "Financial District/South Beach": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "CALIFORNIA ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-17",
+      "block": "MARKET ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-19",
+      "block": "SUTTER ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-15",
+      "block": "MISSION ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-06-20",
+      "block": "OFARRELL ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-05-18",
+      "block": "SOUTH PARK"
+    }
+  ],
+  "Haight Ashbury": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "WALLER ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "BRODERICK ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Parking curb management customer callback",
+      "date": "2026-06-10",
+      "block": "SHRADER ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Residential parking permit customer callback",
+      "date": "2026-06-02",
+      "block": "FREDERICK ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-02",
+      "block": "BUENA VISTA AVE WEST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction materials",
+      "date": "2026-06-19",
+      "block": "CENTRAL AVE"
+    }
+  ],
+  "Outer Richmond": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "24TH AVE"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-19",
+      "block": "GEARY BLVD"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "24TH AVE"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-14",
+      "block": "30TH AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-06-20",
+      "block": "GREAT HWY"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-06-17",
+      "block": "34TH AVE"
+    }
+  ],
+  "Bernal Heights": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "CESAR CHAVEZ ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-17",
+      "block": "BRONTE ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "PRECITA AVE"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-16",
+      "block": "FOLSOM ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-06-04",
+      "block": "HOLLADAY AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction materials",
+      "date": "2026-06-01",
+      "block": "RUTLEDGE ST"
+    }
+  ],
+  "Western Addition": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "VAN NESS AVE"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-19",
+      "block": "PIERCE ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "STEINER ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-04",
+      "block": "FRANKLIN ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction materials",
+      "date": "2026-06-15",
+      "block": "PIERCE ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-05-25",
+      "block": "FERN ST"
+    }
+  ],
+  "Marina": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "DIVISADERO ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "FILLMORE ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-07",
+      "block": "LAGUNA ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-06-16",
+      "block": "MAGNOLIA ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-06-12",
+      "block": "GREENWICH ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Bicycle parking sharing complaint",
+      "date": "2026-06-14",
+      "block": "WEBSTER ST"
+    }
+  ],
+  "Excelsior": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-20",
+      "block": "MADISON ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "MORSE ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "NAPLES ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-05-23",
+      "block": "MISSION ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-06-04",
+      "block": "BALTIMORE WAY"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-05-10",
+      "block": "PRAGUE ST"
+    }
+  ],
+  "West of Twin Peaks": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "DIAMOND ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "SLOAT BLVD"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Mobile storage container",
+      "date": "2026-04-29",
+      "block": "ROCKDALE DR"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-11",
+      "block": "VICENTE ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction materials",
+      "date": "2026-06-06",
+      "block": "BELLA VISTA WAY"
+    },
+    {
+      "service": "Tree Maintenance",
+      "subtype": "damaging_property",
+      "detail": "Damaging property: Lifted sidewalk tree roots",
+      "date": "2026-06-18",
+      "block": "BORICA ST"
+    }
+  ],
+  "Pacific Heights": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "GOUGH ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "JACKSON ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-07",
+      "block": "PACIFIC AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-06-13",
+      "block": "PACIFIC AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-06-10",
+      "block": "JACKSON ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Bicycle parking sharing complaint",
+      "date": "2026-06-16",
+      "block": "BUSH ST"
+    }
+  ],
+  "Inner Sunset": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "FUNSTON AVE"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-19",
+      "block": "12TH AVE"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-18",
+      "block": "16TH AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Mobile storage container",
+      "date": "2026-04-15",
+      "block": "LAWTON ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-14",
+      "block": "MORAGA ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction materials",
+      "date": "2026-06-17",
+      "block": "PACHECO ST"
+    }
+  ],
+  "Noe Valley": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-19",
+      "block": "SANCHEZ ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-18",
+      "block": "DOLORES ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-17",
+      "block": "ELIZABETH ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-06-04",
+      "block": "22ND ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-05-28",
+      "block": "27TH ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "rent_board",
+      "detail": "Rent board: Fee housing inventory customer callback",
+      "date": "2026-06-10",
+      "block": "CHURCH ST"
+    }
+  ],
+  "Inner Richmond": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "ANZA ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-19",
+      "block": "8TH AVE"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-19",
+      "block": "8TH AVE"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-15",
+      "block": "11TH AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-05-24",
+      "block": "11TH AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction materials",
+      "date": "2026-05-22",
+      "block": "7TH AVE"
+    }
+  ],
+  "Russian Hill": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "CHESTNUT ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "CHESTNUT ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-11",
+      "block": "HYDE ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-06-17",
+      "block": "FILBERT ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Paint shop followup request",
+      "date": "2026-06-10",
+      "block": "JONES ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Bicycle parking sharing complaint",
+      "date": "2026-06-08",
+      "block": "LARKIN ST"
+    }
+  ],
+  "Outer Mission": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "SAN JOSE AVE"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "HARRINGTON ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-18",
+      "block": "GENEVA AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-06-18",
+      "block": "ALEMANY BLVD"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Bicycle parking sharing complaint",
+      "date": "2026-06-10",
+      "block": "RALEIGH ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Sign shop customer callback",
+      "date": "2026-06-02",
+      "block": "ALEMANY BLVD"
+    }
+  ],
+  "Oceanview/Merced/Ingleside": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "ALEMANY BLVD"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-19",
+      "block": "ASHTON AVE"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "HOLLOWAY AVE"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-05-18",
+      "block": "PLYMOUTH AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-06-12",
+      "block": "PLYMOUTH AVE"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "offensive",
+      "detail": "Offensive: Sidewalk in front of property",
+      "date": "2026-05-10",
+      "block": "SAN JOSE AVE"
+    }
+  ],
+  "Lone Mountain/USF": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "GEARY BLVD"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-18",
+      "block": "BAKER ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-19",
+      "block": "FELL ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-19",
+      "block": "MASONIC AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-05-15",
+      "block": "GROVE ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Bicycle parking sharing complaint",
+      "date": "2026-06-06",
+      "block": "WOOD ST"
+    }
+  ],
+  "Portola": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "BACON ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "BACON ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-18",
+      "block": "BRUSSELS ST"
+    },
+    {
+      "service": "Tree Maintenance",
+      "subtype": "damaging_property",
+      "detail": "Damaging property: Lifted sidewalk tree roots",
+      "date": "2026-06-18",
+      "block": "WAYLAND ST"
+    },
+    {
+      "service": "Tree Maintenance",
+      "subtype": "damaging_property",
+      "detail": "Damaging property: Hitting window or building",
+      "date": "2026-06-18",
+      "block": "SOMERSET ST"
+    },
+    {
+      "service": "Sidewalk and Curb",
+      "subtype": "sidewalk_defect",
+      "detail": "Sidewalk defect: Lifted sidewalk tree roots",
+      "date": "2026-04-14",
+      "block": "SWEENY ST"
+    }
+  ],
+  "North Beach": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "FILBERT ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "BEACH ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-05-24",
+      "block": "COLUMBUS AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-05-13",
+      "block": "THE EMBARCADERO"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Bicycle parking sharing complaint",
+      "date": "2026-06-19",
+      "block": "VALLEJO ST"
+    },
+    {
+      "service": "Tree Maintenance",
+      "subtype": "damaging_property",
+      "detail": "Damaging property: Lifted sidewalk tree roots",
+      "date": "2026-06-08",
+      "block": "KEARNY ST"
+    }
+  ],
+  "Mission Bay": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "5TH ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "BRIDGEVIEW WAY"
+    },
+    {
+      "service": "General Request",
+      "subtype": "human_services_agency",
+      "detail": "Human services agency: Disability aging services customer callback",
+      "date": "2026-06-01",
+      "block": "CHINA BASIN ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-01",
+      "block": "4TH ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-05-19",
+      "block": "3RD ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Bicycle parking sharing complaint",
+      "date": "2026-06-13",
+      "block": "TERRY A FRANCOIS BLVD"
+    }
+  ],
+  "Potrero Hill": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "INDIANA ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-19",
+      "block": "CONNECTICUT ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "INDIANA ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-06",
+      "block": "ILLINOIS ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-05-13",
+      "block": "MINNESOTA ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-04-29",
+      "block": "RHODE ISLAND ST"
+    }
+  ],
+  "Chinatown": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "KEARNY ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-17",
+      "block": "STOCKTON ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-19",
+      "block": "SCOTLAND ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-05-25",
+      "block": "GRANT AVE"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Parking enforcement customer callback",
+      "date": "2026-06-15",
+      "block": "CALIFORNIA ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "offensive",
+      "detail": "Offensive: Sidewalk in front of property",
+      "date": "2026-06-16",
+      "block": "SANSOME ST"
+    }
+  ],
+  "Golden Gate Park": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "FULTON ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-09",
+      "block": "MARTIN LUTHER KING JR DR"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other contained hazardous waste",
+      "date": "2026-06-18",
+      "block": "FULTON ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "recreation_and_park_department",
+      "detail": "Recreation and park department: Rpd other complaint",
+      "date": "2026-06-08",
+      "block": "Golden Gate Park I POI"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Scooter without license plate",
+      "date": "2026-05-23",
+      "block": "LINCOLN WAY"
+    },
+    {
+      "service": "General Request",
+      "subtype": "animal_care_and_control",
+      "detail": "Animal care and control: Dead animal",
+      "date": "2026-06-09",
+      "block": "LINCOLN WAY"
+    }
+  ],
+  "Glen Park": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-19",
+      "block": "ARLINGTON ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "MATEO ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Mobile storage container",
+      "date": "2026-06-12",
+      "block": "LAIDLEY ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-19",
+      "block": "DIAMOND ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-06-05",
+      "block": "POPPY LN"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Parking enforcement customer callback",
+      "date": "2026-06-15",
+      "block": "PARADISE AVE"
+    }
+  ],
+  "Visitacion Valley": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-19",
+      "block": "BAY SHORE BLVD"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "HAHN ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-05-17",
+      "block": "HARKNESS AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Tree shrub bush privately maintained",
+      "date": "2026-05-27",
+      "block": "BISHOP ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction materials",
+      "date": "2026-05-22",
+      "block": "SANTOS ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Bicycle parking sharing complaint",
+      "date": "2026-06-15",
+      "block": "BAY SHORE BLVD"
+    }
+  ],
+  "Presidio Heights": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "SACRAMENTO ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Oil paint other liquid spill wet",
+      "date": "2026-06-17",
+      "block": "GEARY BLVD"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "CALIFORNIA ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-02",
+      "block": "CALIFORNIA ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Bicycle parking sharing complaint",
+      "date": "2026-06-02",
+      "block": "LYON ST"
+    },
+    {
+      "service": "Tree Maintenance",
+      "subtype": "damaging_property",
+      "detail": "Damaging property: Hitting window or building",
+      "date": "2026-05-29",
+      "block": "GEARY BLVD"
+    }
+  ],
+  "Japantown": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "STEINER ST"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-17",
+      "block": "POST ST"
+    },
+    {
+      "service": "Graffiti Public",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-06",
+      "block": "SUTTER ST"
+    },
+    {
+      "service": "Tree Maintenance",
+      "subtype": "damaging_property",
+      "detail": "Damaging property: Hitting window or building",
+      "date": "2026-05-15",
+      "block": "BAKER ST"
+    },
+    {
+      "service": "Sidewalk and Curb",
+      "subtype": "sidewalk_defect",
+      "detail": "Sidewalk defect: Lifted sidewalk tree roots",
+      "date": "2026-06-04",
+      "block": "STEINER ST"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Scooter without license plate",
+      "date": "2026-06-19",
+      "block": "WEBSTER ST"
+    }
+  ],
+  "Lakeshore": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "BROTHERHOOD WAY"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-16",
+      "block": "ZOO RD"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-06-02",
+      "block": "19TH AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_parking_space_or_strip",
+      "detail": "Blocked parking space or strip: Construction equipment",
+      "date": "2026-05-26",
+      "block": "LAKE MERCED BLVD"
+    },
+    {
+      "service": "General Request",
+      "subtype": "recreation_and_park_department",
+      "detail": "Recreation and park department: Rpd other other",
+      "date": "2026-06-08",
+      "block": "Lake Merced Park I POI"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Transportation engineering complaint",
+      "date": "2026-06-16",
+      "block": "43RD AVE"
+    }
+  ],
+  "Twin Peaks": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-20",
+      "block": "CHRISTMAS TREE POINT RD"
+    },
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-17",
+      "block": "MARKET ST"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "not_offensive",
+      "detail": "Not offensive: Sidewalk in front of property",
+      "date": "2026-05-17",
+      "block": "MARKET ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "recreation_and_park_department",
+      "detail": "Recreation and park department: Rpd other complaint",
+      "date": "2026-06-19",
+      "block": "PORTOLA DR"
+    },
+    {
+      "service": "General Request",
+      "subtype": "municipal_transportation_agency",
+      "detail": "Municipal transportation agency: Paint shop followup request",
+      "date": "2026-06-08",
+      "block": "PORTOLA DR"
+    },
+    {
+      "service": "Graffiti Private",
+      "subtype": "offensive",
+      "detail": "Offensive: Sidewalk in front of property",
+      "date": "2026-05-17",
+      "block": "MARKET ST"
+    }
+  ],
+  "McLaren Park": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other bagged boxed contained garbage",
+      "date": "2026-06-20",
+      "block": "MANSELL ST"
+    },
+    {
+      "service": "Tree Maintenance",
+      "subtype": "damaging_property",
+      "detail": "Damaging property: Lifted sidewalk tree roots",
+      "date": "2026-04-07",
+      "block": "DELTA ST"
+    },
+    {
+      "service": "Sidewalk and Curb",
+      "subtype": "sidewalk_defect",
+      "detail": "Sidewalk defect: Lifted sidewalk tree roots",
+      "date": "2026-04-22",
+      "block": "DELTA ST"
+    },
+    {
+      "service": "General Request",
+      "subtype": "recreation_and_park_department",
+      "detail": "Recreation and park department: Rpd other",
+      "date": "2026-06-18",
+      "block": "John McLaren Park I POI"
+    },
+    {
+      "service": "RPD General",
+      "subtype": "park_services_area",
+      "detail": "Park services area: Horticultural bushes plants",
+      "date": "2026-06-03",
+      "block": "ELLIOT ST"
+    },
+    {
+      "service": "RPD General",
+      "subtype": "park_services_area",
+      "detail": "Park services area: Lost and found",
+      "date": "2026-05-10",
+      "block": "JOHN F SHELLEY DR"
+    }
+  ],
+  "Seacliff": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Other loose garbage debris yard waste",
+      "date": "2026-06-19",
+      "block": "27TH AVE"
+    },
+    {
+      "service": "Sidewalk and Curb",
+      "subtype": "sidewalk_defect",
+      "detail": "Sidewalk defect: Lifted sidewalk tree roots",
+      "date": "2026-04-23",
+      "block": "LAKE ST"
+    },
+    {
+      "service": "Tree Maintenance",
+      "subtype": "overgrown_tree",
+      "detail": "Overgrown tree: Blocking traffic signal",
+      "date": "2026-05-23",
+      "block": "30TH AVE"
+    },
+    {
+      "service": "Streetlights",
+      "subtype": "light",
+      "detail": "Light on all the time",
+      "date": "2026-05-14",
+      "block": "EL CAMINO DEL MAR"
+    },
+    {
+      "service": "Sidewalk and Curb",
+      "subtype": "sidewalk_defect",
+      "detail": "Sidewalk defect: Lifted sidewalk other",
+      "date": "2026-04-13",
+      "block": "LAKE ST"
+    },
+    {
+      "service": "Street Defect",
+      "subtype": "curb_or_curb_ramp_defect",
+      "detail": "Curb or curb ramp defect",
+      "date": "2026-03-30",
+      "block": "EL CAMINO DEL MAR"
+    }
+  ],
+  "Treasure Island": [
+    {
+      "service": "Street and Sidewalk Cleaning",
+      "subtype": "garbage_and_debris",
+      "detail": "Garbage and debris: Transit shelter platform",
+      "date": "2026-06-18",
+      "block": "13TH TI ST"
+    },
+    {
+      "service": "Street Defect",
+      "subtype": "curb_or_curb_ramp_defect",
+      "detail": "Curb or curb ramp defect",
+      "date": "2026-05-29",
+      "block": "FOREST RD"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Other scooter bike",
+      "date": "2026-04-12",
+      "block": "CLIPPER COVE WAY"
+    },
+    {
+      "service": "Tree Maintenance",
+      "subtype": "damaged_tree",
+      "detail": "Damaged tree: Dead tree",
+      "date": "2026-06-15",
+      "block": "AVENUE OF THE PALMS"
+    },
+    {
+      "service": "Tree Maintenance",
+      "subtype": "overgrown_tree",
+      "detail": "Overgrown tree: Blocking sidewalk",
+      "date": "2026-05-01",
+      "block": "NORTHPOINT DR"
+    },
+    {
+      "service": "Litter Receptacle Maintenance",
+      "subtype": "toters_left_out_24x7",
+      "detail": "Toters left out 24x7",
+      "date": "2026-04-30",
+      "block": "AVENUE E"
+    }
+  ],
+  "Presidio": [
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Scooter without license plate",
+      "date": "2026-06-19",
+      "block": "YACHT RD"
+    },
+    {
+      "service": "RPD General",
+      "subtype": "park_services_area",
+      "detail": "Park services area: Horticultural bushes plants",
+      "date": "2026-03-30",
+      "block": "LYON ST"
+    },
+    {
+      "service": "Illegal Postings",
+      "subtype": "posting_too_large_in_size",
+      "detail": "Posting too large in size",
+      "date": "2025-07-25",
+      "block": "GORGAS AVE"
+    },
+    {
+      "service": "Tree Maintenance",
+      "subtype": "damaged_tree",
+      "detail": "Damaged tree: About to fall",
+      "date": "2026-05-27",
+      "block": "DOVE LOOP"
+    },
+    {
+      "service": "Streetlights",
+      "subtype": "light",
+      "detail": "Light on all the time",
+      "date": "2026-06-03",
+      "block": "PACIFIC AVE"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Other scooter bike",
+      "date": "2026-06-18",
+      "block": "PERSHING DR"
+    }
+  ],
+  "Lincoln Park": [
+    {
+      "service": "Tree Maintenance",
+      "subtype": "overgrown_tree",
+      "detail": "Overgrown tree: Blocking street lights",
+      "date": "2026-06-11",
+      "block": "SEAL ROCK DR"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: A frame construction",
+      "date": "2026-06-12",
+      "block": "SEAL ROCK DR"
+    },
+    {
+      "service": "Blocked Street and Sidewalk",
+      "subtype": "blocked_sidewalk",
+      "detail": "Blocked sidewalk: Lime standing scooter",
+      "date": "2026-04-20",
+      "block": "42ND AVE"
+    },
+    {
+      "service": "RPD General",
+      "subtype": "park_patrol",
+      "detail": "Park patrol: Park rules violation",
+      "date": "2026-06-07",
+      "block": "Lincoln Park I POI"
+    },
+    {
+      "service": "RPD General",
+      "subtype": "urban_forestry",
+      "detail": "Urban forestry: Tree needs inspection",
+      "date": "2026-05-28",
+      "block": "EL CAMINO DEL MAR"
+    },
+    {
+      "service": "MTA Parking Traffic Signs Normal Priority",
+      "subtype": "other_parking_type",
+      "detail": "Other parking type: Defaced ok",
+      "date": "2026-01-30",
+      "block": "EL CAMINO DEL MAR"
+    }
+  ]
+}

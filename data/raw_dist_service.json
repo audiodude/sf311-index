@@ -1,0 +1,351 @@
+[{"supervisor_district":"0.0","service_name":"Blocked Street and Sidewalk","c":"3"}
+,{"supervisor_district":"0.0","service_name":"Encampment","c":"1"}
+,{"supervisor_district":"0.0","service_name":"General Request","c":"2"}
+,{"supervisor_district":"0.0","service_name":"Litter Receptacle Maintenance","c":"2"}
+,{"supervisor_district":"0.0","service_name":"Parking Enforcement","c":"5"}
+,{"supervisor_district":"0.0","service_name":"Sidewalk and Curb","c":"9"}
+,{"supervisor_district":"0.0","service_name":"Street and Sidewalk Cleaning","c":"17"}
+,{"supervisor_district":"0.0","service_name":"Streetlights","c":"4"}
+,{"supervisor_district":"0.0","service_name":"Tree Maintenance","c":"1"}
+,{"supervisor_district":"1.0","service_name":"311 Complaints","c":"4"}
+,{"supervisor_district":"1.0","service_name":"Autonomous Vehicle Complaints","c":"30"}
+,{"supervisor_district":"1.0","service_name":"Blocked Street and Sidewalk","c":"376"}
+,{"supervisor_district":"1.0","service_name":"Charging Station Site Nomination","c":"1"}
+,{"supervisor_district":"1.0","service_name":"Damage Property","c":"725"}
+,{"supervisor_district":"1.0","service_name":"Encampment","c":"1018"}
+,{"supervisor_district":"1.0","service_name":"General Request","c":"2623"}
+,{"supervisor_district":"1.0","service_name":"Graffiti Private","c":"729"}
+,{"supervisor_district":"1.0","service_name":"Graffiti Public","c":"3467"}
+,{"supervisor_district":"1.0","service_name":"Illegal Postings","c":"334"}
+,{"supervisor_district":"1.0","service_name":"Litter Receptacle Maintenance","c":"594"}
+,{"supervisor_district":"1.0","service_name":"MTA Parking Traffic Signs High Priority","c":"156"}
+,{"supervisor_district":"1.0","service_name":"MTA Parking Traffic Signs Normal Priority","c":"544"}
+,{"supervisor_district":"1.0","service_name":"Muni Employee Feedback","c":"271"}
+,{"supervisor_district":"1.0","service_name":"Muni Service Feedback","c":"426"}
+,{"supervisor_district":"1.0","service_name":"Noise","c":"795"}
+,{"supervisor_district":"1.0","service_name":"Parking Enforcement","c":"14466"}
+,{"supervisor_district":"1.0","service_name":"Residential Building","c":"246"}
+,{"supervisor_district":"1.0","service_name":"RPD General","c":"2079"}
+,{"supervisor_district":"1.0","service_name":"Sewer","c":"1164"}
+,{"supervisor_district":"1.0","service_name":"Shared Spaces Request","c":"38"}
+,{"supervisor_district":"1.0","service_name":"Sidewalk and Curb","c":"689"}
+,{"supervisor_district":"1.0","service_name":"Street and Sidewalk Cleaning","c":"19192"}
+,{"supervisor_district":"1.0","service_name":"Street Defect","c":"584"}
+,{"supervisor_district":"1.0","service_name":"Streetlights","c":"311"}
+,{"supervisor_district":"1.0","service_name":"Tree Maintenance","c":"870"}
+,{"supervisor_district":"1.0","service_name":"Waste of Water","c":"7"}
+,{"supervisor_district":"1.0","service_name":"Water Quality","c":"47"}
+,{"supervisor_district":"2.0","service_name":"311 Complaints","c":"28"}
+,{"supervisor_district":"2.0","service_name":"Autonomous Vehicle Complaints","c":"47"}
+,{"supervisor_district":"2.0","service_name":"Blocked Street and Sidewalk","c":"1227"}
+,{"supervisor_district":"2.0","service_name":"Damage Property","c":"553"}
+,{"supervisor_district":"2.0","service_name":"Encampment","c":"1685"}
+,{"supervisor_district":"2.0","service_name":"General Request","c":"3746"}
+,{"supervisor_district":"2.0","service_name":"Graffiti Private","c":"1381"}
+,{"supervisor_district":"2.0","service_name":"Graffiti Public","c":"4038"}
+,{"supervisor_district":"2.0","service_name":"Illegal Postings","c":"436"}
+,{"supervisor_district":"2.0","service_name":"Litter Receptacle Maintenance","c":"690"}
+,{"supervisor_district":"2.0","service_name":"MTA Parking Traffic Signs High Priority","c":"121"}
+,{"supervisor_district":"2.0","service_name":"MTA Parking Traffic Signs Normal Priority","c":"575"}
+,{"supervisor_district":"2.0","service_name":"Muni Employee Feedback","c":"311"}
+,{"supervisor_district":"2.0","service_name":"Muni Service Feedback","c":"417"}
+,{"supervisor_district":"2.0","service_name":"Noise","c":"1548"}
+,{"supervisor_district":"2.0","service_name":"Parking Enforcement","c":"15870"}
+,{"supervisor_district":"2.0","service_name":"Residential Building","c":"381"}
+,{"supervisor_district":"2.0","service_name":"RPD General","c":"856"}
+,{"supervisor_district":"2.0","service_name":"Sewer","c":"887"}
+,{"supervisor_district":"2.0","service_name":"Shared Spaces Request","c":"103"}
+,{"supervisor_district":"2.0","service_name":"Sidewalk and Curb","c":"1000"}
+,{"supervisor_district":"2.0","service_name":"Street and Sidewalk Cleaning","c":"19807"}
+,{"supervisor_district":"2.0","service_name":"Street Defect","c":"1054"}
+,{"supervisor_district":"2.0","service_name":"Streetlights","c":"221"}
+,{"supervisor_district":"2.0","service_name":"Tree Maintenance","c":"1421"}
+,{"supervisor_district":"2.0","service_name":"Waste of Water","c":"8"}
+,{"supervisor_district":"2.0","service_name":"Water Quality","c":"29"}
+,{"supervisor_district":"3.0","service_name":"311 Complaints","c":"6"}
+,{"supervisor_district":"3.0","service_name":"Autonomous Vehicle Complaints","c":"72"}
+,{"supervisor_district":"3.0","service_name":"Blocked Street and Sidewalk","c":"5208"}
+,{"supervisor_district":"3.0","service_name":"Damage Property","c":"961"}
+,{"supervisor_district":"3.0","service_name":"Encampment","c":"4235"}
+,{"supervisor_district":"3.0","service_name":"General Request","c":"7220"}
+,{"supervisor_district":"3.0","service_name":"Graffiti Private","c":"3740"}
+,{"supervisor_district":"3.0","service_name":"Graffiti Public","c":"6167"}
+,{"supervisor_district":"3.0","service_name":"Illegal Postings","c":"498"}
+,{"supervisor_district":"3.0","service_name":"Litter Receptacle Maintenance","c":"1269"}
+,{"supervisor_district":"3.0","service_name":"MTA Parking Traffic Signs High Priority","c":"166"}
+,{"supervisor_district":"3.0","service_name":"MTA Parking Traffic Signs Normal Priority","c":"745"}
+,{"supervisor_district":"3.0","service_name":"Muni Employee Feedback","c":"644"}
+,{"supervisor_district":"3.0","service_name":"Muni Service Feedback","c":"836"}
+,{"supervisor_district":"3.0","service_name":"Noise","c":"2046"}
+,{"supervisor_district":"3.0","service_name":"Parking Enforcement","c":"14538"}
+,{"supervisor_district":"3.0","service_name":"Residential Building","c":"729"}
+,{"supervisor_district":"3.0","service_name":"RPD General","c":"755"}
+,{"supervisor_district":"3.0","service_name":"Sewer","c":"1097"}
+,{"supervisor_district":"3.0","service_name":"Shared Spaces Request","c":"100"}
+,{"supervisor_district":"3.0","service_name":"Sidewalk and Curb","c":"1157"}
+,{"supervisor_district":"3.0","service_name":"Street and Sidewalk Cleaning","c":"42812"}
+,{"supervisor_district":"3.0","service_name":"Street Defect","c":"1835"}
+,{"supervisor_district":"3.0","service_name":"Streetlights","c":"504"}
+,{"supervisor_district":"3.0","service_name":"Tree Maintenance","c":"1508"}
+,{"supervisor_district":"3.0","service_name":"Waste of Water","c":"12"}
+,{"supervisor_district":"3.0","service_name":"Water Quality","c":"36"}
+,{"supervisor_district":"4.0","service_name":"311 Complaints","c":"4"}
+,{"supervisor_district":"4.0","service_name":"Autonomous Vehicle Complaints","c":"12"}
+,{"supervisor_district":"4.0","service_name":"Blocked Street and Sidewalk","c":"266"}
+,{"supervisor_district":"4.0","service_name":"Damage Property","c":"477"}
+,{"supervisor_district":"4.0","service_name":"Encampment","c":"379"}
+,{"supervisor_district":"4.0","service_name":"General Request","c":"2027"}
+,{"supervisor_district":"4.0","service_name":"Graffiti Private","c":"558"}
+,{"supervisor_district":"4.0","service_name":"Graffiti Public","c":"2832"}
+,{"supervisor_district":"4.0","service_name":"Illegal Postings","c":"115"}
+,{"supervisor_district":"4.0","service_name":"Litter Receptacle Maintenance","c":"423"}
+,{"supervisor_district":"4.0","service_name":"MTA Parking Traffic Signs High Priority","c":"125"}
+,{"supervisor_district":"4.0","service_name":"MTA Parking Traffic Signs Normal Priority","c":"381"}
+,{"supervisor_district":"4.0","service_name":"Muni Employee Feedback","c":"230"}
+,{"supervisor_district":"4.0","service_name":"Muni Service Feedback","c":"309"}
+,{"supervisor_district":"4.0","service_name":"Noise","c":"504"}
+,{"supervisor_district":"4.0","service_name":"Parking Enforcement","c":"9804"}
+,{"supervisor_district":"4.0","service_name":"Residential Building","c":"138"}
+,{"supervisor_district":"4.0","service_name":"RPD General","c":"912"}
+,{"supervisor_district":"4.0","service_name":"Sewer","c":"808"}
+,{"supervisor_district":"4.0","service_name":"Shared Spaces Request","c":"31"}
+,{"supervisor_district":"4.0","service_name":"Sidewalk and Curb","c":"1015"}
+,{"supervisor_district":"4.0","service_name":"Street and Sidewalk Cleaning","c":"10402"}
+,{"supervisor_district":"4.0","service_name":"Street Defect","c":"466"}
+,{"supervisor_district":"4.0","service_name":"Streetlights","c":"412"}
+,{"supervisor_district":"4.0","service_name":"Tree Maintenance","c":"762"}
+,{"supervisor_district":"4.0","service_name":"Waste of Water","c":"2"}
+,{"supervisor_district":"4.0","service_name":"Water Quality","c":"65"}
+,{"supervisor_district":"5.0","service_name":"311 Complaints","c":"10"}
+,{"supervisor_district":"5.0","service_name":"Autonomous Vehicle Complaints","c":"83"}
+,{"supervisor_district":"5.0","service_name":"Blocked Street and Sidewalk","c":"1207"}
+,{"supervisor_district":"5.0","service_name":"Charging Station Site Nomination","c":"1"}
+,{"supervisor_district":"5.0","service_name":"Damage Property","c":"1013"}
+,{"supervisor_district":"5.0","service_name":"Encampment","c":"5866"}
+,{"supervisor_district":"5.0","service_name":"General Request","c":"7309"}
+,{"supervisor_district":"5.0","service_name":"Graffiti Private","c":"3919"}
+,{"supervisor_district":"5.0","service_name":"Graffiti Public","c":"12552"}
+,{"supervisor_district":"5.0","service_name":"Illegal Postings","c":"1325"}
+,{"supervisor_district":"5.0","service_name":"Litter Receptacle Maintenance","c":"1240"}
+,{"supervisor_district":"5.0","service_name":"MTA Parking Traffic Signs High Priority","c":"127"}
+,{"supervisor_district":"5.0","service_name":"MTA Parking Traffic Signs Normal Priority","c":"1176"}
+,{"supervisor_district":"5.0","service_name":"Muni Employee Feedback","c":"508"}
+,{"supervisor_district":"5.0","service_name":"Muni Service Feedback","c":"483"}
+,{"supervisor_district":"5.0","service_name":"Noise","c":"3694"}
+,{"supervisor_district":"5.0","service_name":"Parking Enforcement","c":"14190"}
+,{"supervisor_district":"5.0","service_name":"Residential Building","c":"1131"}
+,{"supervisor_district":"5.0","service_name":"RPD General","c":"2384"}
+,{"supervisor_district":"5.0","service_name":"Service Request Copy","c":"1"}
+,{"supervisor_district":"5.0","service_name":"Sewer","c":"921"}
+,{"supervisor_district":"5.0","service_name":"Shared Spaces Request","c":"64"}
+,{"supervisor_district":"5.0","service_name":"Sidewalk and Curb","c":"998"}
+,{"supervisor_district":"5.0","service_name":"Street and Sidewalk Cleaning","c":"47653"}
+,{"supervisor_district":"5.0","service_name":"Street Defect","c":"1217"}
+,{"supervisor_district":"5.0","service_name":"Streetlights","c":"450"}
+,{"supervisor_district":"5.0","service_name":"Tree Maintenance","c":"1731"}
+,{"supervisor_district":"5.0","service_name":"Waste of Water","c":"10"}
+,{"supervisor_district":"5.0","service_name":"Water Quality","c":"18"}
+,{"supervisor_district":"6.0","service_name":"311 Complaints","c":"8"}
+,{"supervisor_district":"6.0","service_name":"Autonomous Vehicle Complaints","c":"108"}
+,{"supervisor_district":"6.0","service_name":"Blocked Street and Sidewalk","c":"4196"}
+,{"supervisor_district":"6.0","service_name":"Damage Property","c":"1453"}
+,{"supervisor_district":"6.0","service_name":"Encampment","c":"11709"}
+,{"supervisor_district":"6.0","service_name":"General Request","c":"11168"}
+,{"supervisor_district":"6.0","service_name":"Graffiti Private","c":"4691"}
+,{"supervisor_district":"6.0","service_name":"Graffiti Public","c":"9265"}
+,{"supervisor_district":"6.0","service_name":"Illegal Postings","c":"478"}
+,{"supervisor_district":"6.0","service_name":"Litter Receptacle Maintenance","c":"1430"}
+,{"supervisor_district":"6.0","service_name":"MTA Parking Traffic Signs High Priority","c":"250"}
+,{"supervisor_district":"6.0","service_name":"MTA Parking Traffic Signs Normal Priority","c":"1033"}
+,{"supervisor_district":"6.0","service_name":"Muni Employee Feedback","c":"939"}
+,{"supervisor_district":"6.0","service_name":"Muni Service Feedback","c":"818"}
+,{"supervisor_district":"6.0","service_name":"Noise","c":"3143"}
+,{"supervisor_district":"6.0","service_name":"Parking Enforcement","c":"14926"}
+,{"supervisor_district":"6.0","service_name":"Residential Building","c":"517"}
+,{"supervisor_district":"6.0","service_name":"RPD General","c":"1001"}
+,{"supervisor_district":"6.0","service_name":"Sewer","c":"1080"}
+,{"supervisor_district":"6.0","service_name":"Shared Spaces Request","c":"78"}
+,{"supervisor_district":"6.0","service_name":"Sidewalk and Curb","c":"1267"}
+,{"supervisor_district":"6.0","service_name":"Street and Sidewalk Cleaning","c":"47061"}
+,{"supervisor_district":"6.0","service_name":"Street Defect","c":"1336"}
+,{"supervisor_district":"6.0","service_name":"Streetlights","c":"988"}
+,{"supervisor_district":"6.0","service_name":"Tree Maintenance","c":"1897"}
+,{"supervisor_district":"6.0","service_name":"Waste of Water","c":"15"}
+,{"supervisor_district":"6.0","service_name":"Water Quality","c":"14"}
+,{"supervisor_district":"7.0","service_name":"311 Complaints","c":"5"}
+,{"supervisor_district":"7.0","service_name":"Autonomous Vehicle Complaints","c":"25"}
+,{"supervisor_district":"7.0","service_name":"Blocked Street and Sidewalk","c":"441"}
+,{"supervisor_district":"7.0","service_name":"Charging Station Site Nomination","c":"1"}
+,{"supervisor_district":"7.0","service_name":"Damage Property","c":"546"}
+,{"supervisor_district":"7.0","service_name":"Encampment","c":"428"}
+,{"supervisor_district":"7.0","service_name":"General Request","c":"3076"}
+,{"supervisor_district":"7.0","service_name":"Graffiti Private","c":"1004"}
+,{"supervisor_district":"7.0","service_name":"Graffiti Public","c":"4696"}
+,{"supervisor_district":"7.0","service_name":"Illegal Postings","c":"228"}
+,{"supervisor_district":"7.0","service_name":"Litter Receptacle Maintenance","c":"421"}
+,{"supervisor_district":"7.0","service_name":"MTA Parking Traffic Signs High Priority","c":"210"}
+,{"supervisor_district":"7.0","service_name":"MTA Parking Traffic Signs Normal Priority","c":"838"}
+,{"supervisor_district":"7.0","service_name":"Muni Employee Feedback","c":"328"}
+,{"supervisor_district":"7.0","service_name":"Muni Service Feedback","c":"490"}
+,{"supervisor_district":"7.0","service_name":"Noise","c":"609"}
+,{"supervisor_district":"7.0","service_name":"Parking Enforcement","c":"11450"}
+,{"supervisor_district":"7.0","service_name":"Residential Building","c":"294"}
+,{"supervisor_district":"7.0","service_name":"RPD General","c":"839"}
+,{"supervisor_district":"7.0","service_name":"Sewer","c":"1032"}
+,{"supervisor_district":"7.0","service_name":"Shared Spaces Request","c":"45"}
+,{"supervisor_district":"7.0","service_name":"Sidewalk and Curb","c":"1166"}
+,{"supervisor_district":"7.0","service_name":"Street and Sidewalk Cleaning","c":"9754"}
+,{"supervisor_district":"7.0","service_name":"Street Defect","c":"1033"}
+,{"supervisor_district":"7.0","service_name":"Streetlights","c":"439"}
+,{"supervisor_district":"7.0","service_name":"Tree Maintenance","c":"1269"}
+,{"supervisor_district":"7.0","service_name":"Waste of Water","c":"20"}
+,{"supervisor_district":"7.0","service_name":"Water Quality","c":"64"}
+,{"supervisor_district":"8.0","service_name":"311 Complaints","c":"4"}
+,{"supervisor_district":"8.0","service_name":"Autonomous Vehicle Complaints","c":"78"}
+,{"supervisor_district":"8.0","service_name":"Blocked Street and Sidewalk","c":"1006"}
+,{"supervisor_district":"8.0","service_name":"Charging Station Site Nomination","c":"4"}
+,{"supervisor_district":"8.0","service_name":"Damage Property","c":"675"}
+,{"supervisor_district":"8.0","service_name":"Encampment","c":"2741"}
+,{"supervisor_district":"8.0","service_name":"General Request","c":"6416"}
+,{"supervisor_district":"8.0","service_name":"Graffiti Private","c":"4016"}
+,{"supervisor_district":"8.0","service_name":"Graffiti Public","c":"15561"}
+,{"supervisor_district":"8.0","service_name":"Illegal Postings","c":"990"}
+,{"supervisor_district":"8.0","service_name":"Litter Receptacle Maintenance","c":"1041"}
+,{"supervisor_district":"8.0","service_name":"MTA Parking Traffic Signs High Priority","c":"231"}
+,{"supervisor_district":"8.0","service_name":"MTA Parking Traffic Signs Normal Priority","c":"1829"}
+,{"supervisor_district":"8.0","service_name":"Muni Employee Feedback","c":"336"}
+,{"supervisor_district":"8.0","service_name":"Muni Service Feedback","c":"611"}
+,{"supervisor_district":"8.0","service_name":"Noise","c":"1143"}
+,{"supervisor_district":"8.0","service_name":"Parking Enforcement","c":"23199"}
+,{"supervisor_district":"8.0","service_name":"Residential Building","c":"367"}
+,{"supervisor_district":"8.0","service_name":"RPD General","c":"2159"}
+,{"supervisor_district":"8.0","service_name":"Service Request Copy","c":"1"}
+,{"supervisor_district":"8.0","service_name":"Sewer","c":"1420"}
+,{"supervisor_district":"8.0","service_name":"Shared Spaces Request","c":"85"}
+,{"supervisor_district":"8.0","service_name":"Sidewalk and Curb","c":"1172"}
+,{"supervisor_district":"8.0","service_name":"Street and Sidewalk Cleaning","c":"28465"}
+,{"supervisor_district":"8.0","service_name":"Street Defect","c":"1374"}
+,{"supervisor_district":"8.0","service_name":"Streetlights","c":"525"}
+,{"supervisor_district":"8.0","service_name":"Tree Maintenance","c":"2507"}
+,{"supervisor_district":"8.0","service_name":"Waste of Water","c":"19"}
+,{"supervisor_district":"8.0","service_name":"Water Quality","c":"66"}
+,{"supervisor_district":"9.0","service_name":"311 Complaints","c":"8"}
+,{"supervisor_district":"9.0","service_name":"Autonomous Vehicle Complaints","c":"72"}
+,{"supervisor_district":"9.0","service_name":"Blocked Street and Sidewalk","c":"917"}
+,{"supervisor_district":"9.0","service_name":"Charging Station Site Nomination","c":"1"}
+,{"supervisor_district":"9.0","service_name":"Damage Property","c":"779"}
+,{"supervisor_district":"9.0","service_name":"Encampment","c":"5827"}
+,{"supervisor_district":"9.0","service_name":"General Request","c":"6917"}
+,{"supervisor_district":"9.0","service_name":"Graffiti Private","c":"8526"}
+,{"supervisor_district":"9.0","service_name":"Graffiti Public","c":"20621"}
+,{"supervisor_district":"9.0","service_name":"Illegal Postings","c":"959"}
+,{"supervisor_district":"9.0","service_name":"Litter Receptacle Maintenance","c":"1495"}
+,{"supervisor_district":"9.0","service_name":"MTA Parking Traffic Signs High Priority","c":"212"}
+,{"supervisor_district":"9.0","service_name":"MTA Parking Traffic Signs Normal Priority","c":"1405"}
+,{"supervisor_district":"9.0","service_name":"Muni Employee Feedback","c":"618"}
+,{"supervisor_district":"9.0","service_name":"Muni Service Feedback","c":"562"}
+,{"supervisor_district":"9.0","service_name":"Noise","c":"1599"}
+,{"supervisor_district":"9.0","service_name":"Parking Enforcement","c":"27820"}
+,{"supervisor_district":"9.0","service_name":"Residential Building","c":"332"}
+,{"supervisor_district":"9.0","service_name":"RPD General","c":"1212"}
+,{"supervisor_district":"9.0","service_name":"Sewer","c":"1326"}
+,{"supervisor_district":"9.0","service_name":"Shared Spaces Request","c":"91"}
+,{"supervisor_district":"9.0","service_name":"Sidewalk and Curb","c":"1346"}
+,{"supervisor_district":"9.0","service_name":"Street and Sidewalk Cleaning","c":"57177"}
+,{"supervisor_district":"9.0","service_name":"Street Defect","c":"1207"}
+,{"supervisor_district":"9.0","service_name":"Streetlights","c":"585"}
+,{"supervisor_district":"9.0","service_name":"Tree Maintenance","c":"2265"}
+,{"supervisor_district":"9.0","service_name":"Waste of Water","c":"9"}
+,{"supervisor_district":"9.0","service_name":"Water Quality","c":"37"}
+,{"supervisor_district":"10.0","service_name":"311 Complaints","c":"3"}
+,{"supervisor_district":"10.0","service_name":"Autonomous Vehicle Complaints","c":"26"}
+,{"supervisor_district":"10.0","service_name":"Blocked Street and Sidewalk","c":"790"}
+,{"supervisor_district":"10.0","service_name":"Damage Property","c":"604"}
+,{"supervisor_district":"10.0","service_name":"Encampment","c":"2803"}
+,{"supervisor_district":"10.0","service_name":"General Request","c":"4423"}
+,{"supervisor_district":"10.0","service_name":"Graffiti Private","c":"1661"}
+,{"supervisor_district":"10.0","service_name":"Graffiti Public","c":"6354"}
+,{"supervisor_district":"10.0","service_name":"Illegal Postings","c":"223"}
+,{"supervisor_district":"10.0","service_name":"Litter Receptacle Maintenance","c":"814"}
+,{"supervisor_district":"10.0","service_name":"MTA Parking Traffic Signs High Priority","c":"202"}
+,{"supervisor_district":"10.0","service_name":"MTA Parking Traffic Signs Normal Priority","c":"619"}
+,{"supervisor_district":"10.0","service_name":"Muni Employee Feedback","c":"486"}
+,{"supervisor_district":"10.0","service_name":"Muni Service Feedback","c":"454"}
+,{"supervisor_district":"10.0","service_name":"Noise","c":"1002"}
+,{"supervisor_district":"10.0","service_name":"Parking Enforcement","c":"18225"}
+,{"supervisor_district":"10.0","service_name":"Residential Building","c":"408"}
+,{"supervisor_district":"10.0","service_name":"RPD General","c":"1178"}
+,{"supervisor_district":"10.0","service_name":"Sewer","c":"1356"}
+,{"supervisor_district":"10.0","service_name":"Shared Spaces Request","c":"35"}
+,{"supervisor_district":"10.0","service_name":"Sidewalk and Curb","c":"2093"}
+,{"supervisor_district":"10.0","service_name":"Street and Sidewalk Cleaning","c":"29486"}
+,{"supervisor_district":"10.0","service_name":"Street Defect","c":"872"}
+,{"supervisor_district":"10.0","service_name":"Streetlights","c":"544"}
+,{"supervisor_district":"10.0","service_name":"Tree Maintenance","c":"1902"}
+,{"supervisor_district":"10.0","service_name":"Waste of Water","c":"10"}
+,{"supervisor_district":"10.0","service_name":"Water Quality","c":"49"}
+,{"supervisor_district":"11.0","service_name":"311 Complaints","c":"7"}
+,{"supervisor_district":"11.0","service_name":"Autonomous Vehicle Complaints","c":"5"}
+,{"supervisor_district":"11.0","service_name":"Blocked Street and Sidewalk","c":"249"}
+,{"supervisor_district":"11.0","service_name":"Damage Property","c":"223"}
+,{"supervisor_district":"11.0","service_name":"Encampment","c":"398"}
+,{"supervisor_district":"11.0","service_name":"General Request","c":"2494"}
+,{"supervisor_district":"11.0","service_name":"Graffiti Private","c":"453"}
+,{"supervisor_district":"11.0","service_name":"Graffiti Public","c":"1562"}
+,{"supervisor_district":"11.0","service_name":"Illegal Postings","c":"62"}
+,{"supervisor_district":"11.0","service_name":"Litter Receptacle Maintenance","c":"681"}
+,{"supervisor_district":"11.0","service_name":"MTA Parking Traffic Signs High Priority","c":"174"}
+,{"supervisor_district":"11.0","service_name":"MTA Parking Traffic Signs Normal Priority","c":"241"}
+,{"supervisor_district":"11.0","service_name":"Muni Employee Feedback","c":"411"}
+,{"supervisor_district":"11.0","service_name":"Muni Service Feedback","c":"221"}
+,{"supervisor_district":"11.0","service_name":"Noise","c":"1367"}
+,{"supervisor_district":"11.0","service_name":"Parking Enforcement","c":"16722"}
+,{"supervisor_district":"11.0","service_name":"Residential Building","c":"184"}
+,{"supervisor_district":"11.0","service_name":"RPD General","c":"499"}
+,{"supervisor_district":"11.0","service_name":"Sewer","c":"913"}
+,{"supervisor_district":"11.0","service_name":"Shared Spaces Request","c":"27"}
+,{"supervisor_district":"11.0","service_name":"Sidewalk and Curb","c":"606"}
+,{"supervisor_district":"11.0","service_name":"Street and Sidewalk Cleaning","c":"15341"}
+,{"supervisor_district":"11.0","service_name":"Street Defect","c":"584"}
+,{"supervisor_district":"11.0","service_name":"Streetlights","c":"270"}
+,{"supervisor_district":"11.0","service_name":"Tree Maintenance","c":"1190"}
+,{"supervisor_district":"11.0","service_name":"Waste of Water","c":"14"}
+,{"supervisor_district":"11.0","service_name":"Water Quality","c":"29"}
+,{"service_name":"311 Complaints","c":"17"}
+,{"service_name":"Autonomous Vehicle Complaints","c":"153"}
+,{"service_name":"Blocked Street and Sidewalk","c":"16"}
+,{"service_name":"Citations Payment Status","c":"78"}
+,{"service_name":"Citations Protest Status","c":"74"}
+,{"service_name":"Citations Questions Comments","c":"163"}
+,{"service_name":"Damage Property","c":"23"}
+,{"service_name":"Encampment","c":"19"}
+,{"service_name":"General Request","c":"2658"}
+,{"service_name":"Graffiti Private","c":"34"}
+,{"service_name":"Graffiti Public","c":"140"}
+,{"service_name":"Illegal Postings","c":"1"}
+,{"service_name":"Litter Receptacle Maintenance","c":"384"}
+,{"service_name":"MTA Parking Traffic Signs High Priority","c":"2"}
+,{"service_name":"MTA Parking Traffic Signs Normal Priority","c":"63"}
+,{"service_name":"Muni Employee Feedback","c":"1181"}
+,{"service_name":"Muni Service Feedback","c":"1122"}
+,{"service_name":"Noise","c":"45"}
+,{"service_name":"OOC Feedback","c":"90"}
+,{"service_name":"Parking Enforcement","c":"443"}
+,{"service_name":"Records Request","c":"2"}
+,{"service_name":"Residential Building","c":"5"}
+,{"service_name":"RPD General","c":"18"}
+,{"service_name":"RPP Application Status","c":"46"}
+,{"service_name":"RPP Questions Comments","c":"27"}
+,{"service_name":"Service Request Copy","c":"4"}
+,{"service_name":"Sewer","c":"7"}
+,{"service_name":"Shared Spaces Request","c":"1"}
+,{"service_name":"Street and Sidewalk Cleaning","c":"3875"}
+,{"service_name":"Street Defect","c":"172"}
+,{"service_name":"Streetlights","c":"33"}
+,{"service_name":"Taxi Complaint","c":"380"}
+,{"service_name":"Taxi Compliment","c":"18"}
+,{"service_name":"Temporary Sign Applications","c":"249"}
+,{"service_name":"Tree Maintenance","c":"12"}
+,{"service_name":"TTX General","c":"2"}
+,{"service_name":"Volunteer Programs","c":"48"}
+,{"service_name":"Water Quality","c":"1"}]

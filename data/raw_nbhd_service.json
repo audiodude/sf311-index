@@ -1,0 +1,1146 @@
+[{"analysis_neighborhood":"Bayview Hunters Point","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Autonomous Vehicle Complaints","c":"3"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Blocked Street and Sidewalk","c":"212"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Damage Property","c":"248"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Encampment","c":"1580"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"General Request","c":"2338"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Graffiti Private","c":"659"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Graffiti Public","c":"2487"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Illegal Postings","c":"64"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Litter Receptacle Maintenance","c":"418"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"MTA Parking Traffic Signs High Priority","c":"90"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"MTA Parking Traffic Signs Normal Priority","c":"219"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Muni Employee Feedback","c":"326"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Muni Service Feedback","c":"257"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Noise","c":"599"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Parking Enforcement","c":"12235"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Residential Building","c":"284"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"RPD General","c":"373"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Sewer","c":"829"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Shared Spaces Request","c":"20"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Sidewalk and Curb","c":"1338"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Street and Sidewalk Cleaning","c":"17670"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Street Defect","c":"540"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Streetlights","c":"274"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Temporary Sign Applications","c":"2"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Tree Maintenance","c":"1209"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Waste of Water","c":"4"}
+,{"analysis_neighborhood":"Bayview Hunters Point","service_name":"Water Quality","c":"24"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Autonomous Vehicle Complaints","c":"11"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Blocked Street and Sidewalk","c":"198"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Charging Station Site Nomination","c":"1"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Damage Property","c":"206"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Encampment","c":"568"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"General Request","c":"1302"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Graffiti Private","c":"724"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Graffiti Public","c":"2582"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Illegal Postings","c":"175"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Litter Receptacle Maintenance","c":"338"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"MTA Parking Traffic Signs High Priority","c":"69"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"MTA Parking Traffic Signs Normal Priority","c":"359"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Muni Employee Feedback","c":"123"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Muni Service Feedback","c":"143"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Noise","c":"265"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Parking Enforcement","c":"9064"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Residential Building","c":"44"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"RPD General","c":"361"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Sewer","c":"577"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Shared Spaces Request","c":"10"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Sidewalk and Curb","c":"345"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Street and Sidewalk Cleaning","c":"7205"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Street Defect","c":"480"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Streetlights","c":"223"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Temporary Sign Applications","c":"5"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Tree Maintenance","c":"696"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Waste of Water","c":"1"}
+,{"analysis_neighborhood":"Bernal Heights","service_name":"Water Quality","c":"10"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Autonomous Vehicle Complaints","c":"28"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Blocked Street and Sidewalk","c":"401"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Damage Property","c":"204"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Encampment","c":"1552"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"General Request","c":"3203"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Graffiti Private","c":"1588"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Graffiti Public","c":"5473"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Illegal Postings","c":"534"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Litter Receptacle Maintenance","c":"409"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"MTA Parking Traffic Signs High Priority","c":"61"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"MTA Parking Traffic Signs Normal Priority","c":"673"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Muni Employee Feedback","c":"133"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Muni Service Feedback","c":"277"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Noise","c":"407"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Parking Enforcement","c":"6307"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Residential Building","c":"116"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"RPD General","c":"1036"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Sewer","c":"430"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Shared Spaces Request","c":"39"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Sidewalk and Curb","c":"336"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Street and Sidewalk Cleaning","c":"11399"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Street Defect","c":"410"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Streetlights","c":"224"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Temporary Sign Applications","c":"15"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Tree Maintenance","c":"744"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Waste of Water","c":"10"}
+,{"analysis_neighborhood":"Castro/Upper Market","service_name":"Water Quality","c":"25"}
+,{"analysis_neighborhood":"Chinatown","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Autonomous Vehicle Complaints","c":"10"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Blocked Street and Sidewalk","c":"345"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Damage Property","c":"100"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Encampment","c":"454"}
+,{"analysis_neighborhood":"Chinatown","service_name":"General Request","c":"899"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Graffiti Private","c":"664"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Graffiti Public","c":"877"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Illegal Postings","c":"34"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Litter Receptacle Maintenance","c":"176"}
+,{"analysis_neighborhood":"Chinatown","service_name":"MTA Parking Traffic Signs High Priority","c":"24"}
+,{"analysis_neighborhood":"Chinatown","service_name":"MTA Parking Traffic Signs Normal Priority","c":"77"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Muni Employee Feedback","c":"131"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Muni Service Feedback","c":"101"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Noise","c":"191"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Parking Enforcement","c":"1042"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Residential Building","c":"78"}
+,{"analysis_neighborhood":"Chinatown","service_name":"RPD General","c":"174"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Sewer","c":"203"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Shared Spaces Request","c":"16"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Sidewalk and Curb","c":"160"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Street and Sidewalk Cleaning","c":"5369"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Street Defect","c":"207"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Streetlights","c":"58"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Temporary Sign Applications","c":"3"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Tree Maintenance","c":"90"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Waste of Water","c":"2"}
+,{"analysis_neighborhood":"Chinatown","service_name":"Water Quality","c":"6"}
+,{"analysis_neighborhood":"Excelsior","service_name":"311 Complaints","c":"2"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Autonomous Vehicle Complaints","c":"1"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Blocked Street and Sidewalk","c":"116"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Damage Property","c":"75"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Encampment","c":"118"}
+,{"analysis_neighborhood":"Excelsior","service_name":"General Request","c":"1078"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Graffiti Private","c":"103"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Graffiti Public","c":"358"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Illegal Postings","c":"22"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Litter Receptacle Maintenance","c":"396"}
+,{"analysis_neighborhood":"Excelsior","service_name":"MTA Parking Traffic Signs High Priority","c":"30"}
+,{"analysis_neighborhood":"Excelsior","service_name":"MTA Parking Traffic Signs Normal Priority","c":"42"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Muni Employee Feedback","c":"125"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Muni Service Feedback","c":"133"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Noise","c":"276"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Parking Enforcement","c":"7478"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Residential Building","c":"70"}
+,{"analysis_neighborhood":"Excelsior","service_name":"RPD General","c":"176"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Sewer","c":"386"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Shared Spaces Request","c":"13"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Sidewalk and Curb","c":"237"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Street and Sidewalk Cleaning","c":"7105"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Street Defect","c":"218"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Streetlights","c":"102"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Tree Maintenance","c":"513"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Waste of Water","c":"3"}
+,{"analysis_neighborhood":"Excelsior","service_name":"Water Quality","c":"9"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Autonomous Vehicle Complaints","c":"37"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Blocked Street and Sidewalk","c":"4249"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Damage Property","c":"589"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Encampment","c":"2126"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"General Request","c":"2654"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Graffiti Private","c":"780"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Graffiti Public","c":"3017"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Illegal Postings","c":"194"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Litter Receptacle Maintenance","c":"324"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"MTA Parking Traffic Signs High Priority","c":"79"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"MTA Parking Traffic Signs Normal Priority","c":"530"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Muni Employee Feedback","c":"354"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Muni Service Feedback","c":"452"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Noise","c":"488"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Parking Enforcement","c":"5390"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Residential Building","c":"116"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"RPD General","c":"251"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Sewer","c":"365"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Shared Spaces Request","c":"28"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Sidewalk and Curb","c":"462"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Street and Sidewalk Cleaning","c":"7998"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Street Defect","c":"749"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Streetlights","c":"438"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Temporary Sign Applications","c":"16"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Tree Maintenance","c":"336"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Waste of Water","c":"4"}
+,{"analysis_neighborhood":"Financial District/South Beach","service_name":"Water Quality","c":"11"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Autonomous Vehicle Complaints","c":"4"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Blocked Street and Sidewalk","c":"163"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Charging Station Site Nomination","c":"2"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Damage Property","c":"95"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Encampment","c":"82"}
+,{"analysis_neighborhood":"Glen Park","service_name":"General Request","c":"372"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Graffiti Private","c":"392"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Graffiti Public","c":"1887"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Illegal Postings","c":"50"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Litter Receptacle Maintenance","c":"79"}
+,{"analysis_neighborhood":"Glen Park","service_name":"MTA Parking Traffic Signs High Priority","c":"54"}
+,{"analysis_neighborhood":"Glen Park","service_name":"MTA Parking Traffic Signs Normal Priority","c":"233"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Muni Employee Feedback","c":"39"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Muni Service Feedback","c":"81"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Noise","c":"58"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Parking Enforcement","c":"1994"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Residential Building","c":"27"}
+,{"analysis_neighborhood":"Glen Park","service_name":"RPD General","c":"265"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Service Request Copy","c":"1"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Sewer","c":"139"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Shared Spaces Request","c":"3"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Sidewalk and Curb","c":"153"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Street and Sidewalk Cleaning","c":"1217"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Street Defect","c":"195"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Streetlights","c":"63"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Temporary Sign Applications","c":"1"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Tree Maintenance","c":"309"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Waste of Water","c":"2"}
+,{"analysis_neighborhood":"Glen Park","service_name":"Water Quality","c":"7"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Autonomous Vehicle Complaints","c":"18"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Blocked Street and Sidewalk","c":"81"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Charging Station Site Nomination","c":"1"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Damage Property","c":"119"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Encampment","c":"215"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"General Request","c":"367"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Graffiti Private","c":"89"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Graffiti Public","c":"1209"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Illegal Postings","c":"68"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Litter Receptacle Maintenance","c":"47"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"MTA Parking Traffic Signs High Priority","c":"24"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"MTA Parking Traffic Signs Normal Priority","c":"293"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Muni Employee Feedback","c":"37"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Muni Service Feedback","c":"54"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Noise","c":"123"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Parking Enforcement","c":"508"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Residential Building","c":"1"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"RPD General","c":"3154"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Sewer","c":"114"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Shared Spaces Request","c":"5"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Sidewalk and Curb","c":"151"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Street and Sidewalk Cleaning","c":"1576"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Street Defect","c":"88"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Streetlights","c":"94"}
+,{"analysis_neighborhood":"Golden Gate Park","service_name":"Tree Maintenance","c":"101"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"311 Complaints","c":"2"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Autonomous Vehicle Complaints","c":"15"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Blocked Street and Sidewalk","c":"279"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Damage Property","c":"187"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Encampment","c":"546"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"General Request","c":"1201"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Graffiti Private","c":"1597"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Graffiti Public","c":"6145"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Illegal Postings","c":"671"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Litter Receptacle Maintenance","c":"307"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"MTA Parking Traffic Signs High Priority","c":"40"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"MTA Parking Traffic Signs Normal Priority","c":"520"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Muni Employee Feedback","c":"71"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Muni Service Feedback","c":"93"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Noise","c":"445"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Parking Enforcement","c":"7108"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Residential Building","c":"81"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"RPD General","c":"603"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Sewer","c":"243"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Shared Spaces Request","c":"31"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Sidewalk and Curb","c":"213"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Street and Sidewalk Cleaning","c":"10010"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Street Defect","c":"348"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Streetlights","c":"91"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Temporary Sign Applications","c":"18"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Tree Maintenance","c":"512"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Waste of Water","c":"3"}
+,{"analysis_neighborhood":"Haight Ashbury","service_name":"Water Quality","c":"2"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"311 Complaints","c":"3"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Autonomous Vehicle Complaints","c":"41"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Blocked Street and Sidewalk","c":"382"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Charging Station Site Nomination","c":"1"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Damage Property","c":"270"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Encampment","c":"2491"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"General Request","c":"3455"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Graffiti Private","c":"1802"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Graffiti Public","c":"4843"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Illegal Postings","c":"447"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Litter Receptacle Maintenance","c":"445"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"MTA Parking Traffic Signs High Priority","c":"37"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"MTA Parking Traffic Signs Normal Priority","c":"479"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Muni Employee Feedback","c":"110"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Muni Service Feedback","c":"107"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Noise","c":"608"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Parking Enforcement","c":"5022"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Residential Building","c":"145"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"RPD General","c":"549"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Service Request Copy","c":"1"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Sewer","c":"268"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Shared Spaces Request","c":"24"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Sidewalk and Curb","c":"287"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Street and Sidewalk Cleaning","c":"16173"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Street Defect","c":"337"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Streetlights","c":"128"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Temporary Sign Applications","c":"8"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Tree Maintenance","c":"764"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Waste of Water","c":"7"}
+,{"analysis_neighborhood":"Hayes Valley","service_name":"Water Quality","c":"5"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Autonomous Vehicle Complaints","c":"9"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Blocked Street and Sidewalk","c":"109"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Damage Property","c":"227"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Encampment","c":"469"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"General Request","c":"850"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Graffiti Private","c":"310"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Graffiti Public","c":"917"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Illegal Postings","c":"145"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Litter Receptacle Maintenance","c":"151"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"MTA Parking Traffic Signs High Priority","c":"45"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"MTA Parking Traffic Signs Normal Priority","c":"137"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Muni Employee Feedback","c":"76"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Muni Service Feedback","c":"139"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Noise","c":"233"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Parking Enforcement","c":"4347"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Residential Building","c":"98"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"RPD General","c":"179"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Sewer","c":"316"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Shared Spaces Request","c":"15"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Sidewalk and Curb","c":"235"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Street and Sidewalk Cleaning","c":"5977"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Street Defect","c":"179"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Streetlights","c":"55"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Temporary Sign Applications","c":"4"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Tree Maintenance","c":"242"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Waste of Water","c":"1"}
+,{"analysis_neighborhood":"Inner Richmond","service_name":"Water Quality","c":"16"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Autonomous Vehicle Complaints","c":"9"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Blocked Street and Sidewalk","c":"177"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Charging Station Site Nomination","c":"1"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Damage Property","c":"170"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Encampment","c":"184"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"General Request","c":"1065"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Graffiti Private","c":"433"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Graffiti Public","c":"2367"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Illegal Postings","c":"134"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Litter Receptacle Maintenance","c":"146"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"MTA Parking Traffic Signs High Priority","c":"52"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"MTA Parking Traffic Signs Normal Priority","c":"320"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Muni Employee Feedback","c":"94"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Muni Service Feedback","c":"159"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Noise","c":"347"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Parking Enforcement","c":"5737"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Residential Building","c":"74"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"RPD General","c":"149"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Sewer","c":"397"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Shared Spaces Request","c":"16"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Sidewalk and Curb","c":"319"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Street and Sidewalk Cleaning","c":"4823"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Street Defect","c":"343"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Streetlights","c":"94"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Temporary Sign Applications","c":"6"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Tree Maintenance","c":"404"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Waste of Water","c":"2"}
+,{"analysis_neighborhood":"Inner Sunset","service_name":"Water Quality","c":"19"}
+,{"analysis_neighborhood":"Japantown","service_name":"Autonomous Vehicle Complaints","c":"8"}
+,{"analysis_neighborhood":"Japantown","service_name":"Blocked Street and Sidewalk","c":"144"}
+,{"analysis_neighborhood":"Japantown","service_name":"Damage Property","c":"143"}
+,{"analysis_neighborhood":"Japantown","service_name":"Encampment","c":"252"}
+,{"analysis_neighborhood":"Japantown","service_name":"General Request","c":"280"}
+,{"analysis_neighborhood":"Japantown","service_name":"Graffiti Private","c":"124"}
+,{"analysis_neighborhood":"Japantown","service_name":"Graffiti Public","c":"336"}
+,{"analysis_neighborhood":"Japantown","service_name":"Illegal Postings","c":"17"}
+,{"analysis_neighborhood":"Japantown","service_name":"Litter Receptacle Maintenance","c":"143"}
+,{"analysis_neighborhood":"Japantown","service_name":"MTA Parking Traffic Signs High Priority","c":"12"}
+,{"analysis_neighborhood":"Japantown","service_name":"MTA Parking Traffic Signs Normal Priority","c":"36"}
+,{"analysis_neighborhood":"Japantown","service_name":"Muni Employee Feedback","c":"43"}
+,{"analysis_neighborhood":"Japantown","service_name":"Muni Service Feedback","c":"56"}
+,{"analysis_neighborhood":"Japantown","service_name":"Noise","c":"48"}
+,{"analysis_neighborhood":"Japantown","service_name":"Parking Enforcement","c":"432"}
+,{"analysis_neighborhood":"Japantown","service_name":"Residential Building","c":"10"}
+,{"analysis_neighborhood":"Japantown","service_name":"RPD General","c":"48"}
+,{"analysis_neighborhood":"Japantown","service_name":"Sewer","c":"61"}
+,{"analysis_neighborhood":"Japantown","service_name":"Shared Spaces Request","c":"5"}
+,{"analysis_neighborhood":"Japantown","service_name":"Sidewalk and Curb","c":"82"}
+,{"analysis_neighborhood":"Japantown","service_name":"Street and Sidewalk Cleaning","c":"2039"}
+,{"analysis_neighborhood":"Japantown","service_name":"Street Defect","c":"58"}
+,{"analysis_neighborhood":"Japantown","service_name":"Streetlights","c":"12"}
+,{"analysis_neighborhood":"Japantown","service_name":"Temporary Sign Applications","c":"3"}
+,{"analysis_neighborhood":"Japantown","service_name":"Tree Maintenance","c":"51"}
+,{"analysis_neighborhood":"Japantown","service_name":"Water Quality","c":"1"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Autonomous Vehicle Complaints","c":"3"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Blocked Street and Sidewalk","c":"36"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Damage Property","c":"83"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Encampment","c":"86"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"General Request","c":"387"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Graffiti Private","c":"48"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Graffiti Public","c":"418"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Illegal Postings","c":"9"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Litter Receptacle Maintenance","c":"29"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"MTA Parking Traffic Signs High Priority","c":"33"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"MTA Parking Traffic Signs Normal Priority","c":"116"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Muni Employee Feedback","c":"80"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Muni Service Feedback","c":"146"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Noise","c":"81"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Parking Enforcement","c":"1392"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Residential Building","c":"166"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"RPD General","c":"172"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Sewer","c":"78"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Shared Spaces Request","c":"3"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Sidewalk and Curb","c":"156"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Street and Sidewalk Cleaning","c":"700"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Street Defect","c":"97"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Streetlights","c":"46"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Temporary Sign Applications","c":"1"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Tree Maintenance","c":"68"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Waste of Water","c":"4"}
+,{"analysis_neighborhood":"Lakeshore","service_name":"Water Quality","c":"3"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Autonomous Vehicle Complaints","c":"1"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Blocked Street and Sidewalk","c":"5"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Damage Property","c":"8"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Encampment","c":"10"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"General Request","c":"15"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Graffiti Private","c":"4"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Graffiti Public","c":"24"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"MTA Parking Traffic Signs High Priority","c":"2"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"MTA Parking Traffic Signs Normal Priority","c":"8"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Muni Employee Feedback","c":"3"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Muni Service Feedback","c":"3"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Noise","c":"1"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Parking Enforcement","c":"63"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"RPD General","c":"85"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Sewer","c":"6"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Sidewalk and Curb","c":"9"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Street and Sidewalk Cleaning","c":"79"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Street Defect","c":"5"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Streetlights","c":"2"}
+,{"analysis_neighborhood":"Lincoln Park","service_name":"Tree Maintenance","c":"12"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"311 Complaints","c":"2"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Autonomous Vehicle Complaints","c":"12"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Blocked Street and Sidewalk","c":"143"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Damage Property","c":"117"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Encampment","c":"161"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"General Request","c":"580"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Graffiti Private","c":"515"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Graffiti Public","c":"2285"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Illegal Postings","c":"199"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Litter Receptacle Maintenance","c":"143"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"MTA Parking Traffic Signs High Priority","c":"28"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"MTA Parking Traffic Signs Normal Priority","c":"210"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Muni Employee Feedback","c":"92"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Muni Service Feedback","c":"120"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Noise","c":"236"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Parking Enforcement","c":"3270"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Residential Building","c":"65"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"RPD General","c":"106"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Sewer","c":"161"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Shared Spaces Request","c":"2"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Sidewalk and Curb","c":"111"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Street and Sidewalk Cleaning","c":"5283"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Street Defect","c":"160"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Streetlights","c":"30"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Temporary Sign Applications","c":"2"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Tree Maintenance","c":"232"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Waste of Water","c":"1"}
+,{"analysis_neighborhood":"Lone Mountain/USF","service_name":"Water Quality","c":"3"}
+,{"analysis_neighborhood":"Marina","service_name":"311 Complaints","c":"21"}
+,{"analysis_neighborhood":"Marina","service_name":"Autonomous Vehicle Complaints","c":"10"}
+,{"analysis_neighborhood":"Marina","service_name":"Blocked Street and Sidewalk","c":"505"}
+,{"analysis_neighborhood":"Marina","service_name":"Damage Property","c":"147"}
+,{"analysis_neighborhood":"Marina","service_name":"Encampment","c":"640"}
+,{"analysis_neighborhood":"Marina","service_name":"General Request","c":"1458"}
+,{"analysis_neighborhood":"Marina","service_name":"Graffiti Private","c":"337"}
+,{"analysis_neighborhood":"Marina","service_name":"Graffiti Public","c":"776"}
+,{"analysis_neighborhood":"Marina","service_name":"Illegal Postings","c":"95"}
+,{"analysis_neighborhood":"Marina","service_name":"Litter Receptacle Maintenance","c":"314"}
+,{"analysis_neighborhood":"Marina","service_name":"MTA Parking Traffic Signs High Priority","c":"28"}
+,{"analysis_neighborhood":"Marina","service_name":"MTA Parking Traffic Signs Normal Priority","c":"135"}
+,{"analysis_neighborhood":"Marina","service_name":"Muni Employee Feedback","c":"97"}
+,{"analysis_neighborhood":"Marina","service_name":"Muni Service Feedback","c":"118"}
+,{"analysis_neighborhood":"Marina","service_name":"Noise","c":"520"}
+,{"analysis_neighborhood":"Marina","service_name":"Parking Enforcement","c":"7191"}
+,{"analysis_neighborhood":"Marina","service_name":"Residential Building","c":"88"}
+,{"analysis_neighborhood":"Marina","service_name":"RPD General","c":"275"}
+,{"analysis_neighborhood":"Marina","service_name":"Sewer","c":"352"}
+,{"analysis_neighborhood":"Marina","service_name":"Shared Spaces Request","c":"81"}
+,{"analysis_neighborhood":"Marina","service_name":"Sidewalk and Curb","c":"495"}
+,{"analysis_neighborhood":"Marina","service_name":"Street and Sidewalk Cleaning","c":"6968"}
+,{"analysis_neighborhood":"Marina","service_name":"Street Defect","c":"449"}
+,{"analysis_neighborhood":"Marina","service_name":"Streetlights","c":"86"}
+,{"analysis_neighborhood":"Marina","service_name":"Temporary Sign Applications","c":"6"}
+,{"analysis_neighborhood":"Marina","service_name":"Tree Maintenance","c":"439"}
+,{"analysis_neighborhood":"Marina","service_name":"Waste of Water","c":"2"}
+,{"analysis_neighborhood":"Marina","service_name":"Water Quality","c":"15"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Blocked Street and Sidewalk","c":"5"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Damage Property","c":"7"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Encampment","c":"30"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"General Request","c":"32"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Graffiti Private","c":"2"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Graffiti Public","c":"34"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Litter Receptacle Maintenance","c":"4"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"MTA Parking Traffic Signs High Priority","c":"4"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"MTA Parking Traffic Signs Normal Priority","c":"5"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Muni Employee Feedback","c":"6"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Muni Service Feedback","c":"2"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Noise","c":"19"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Parking Enforcement","c":"220"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"RPD General","c":"374"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Sewer","c":"21"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Shared Spaces Request","c":"1"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Sidewalk and Curb","c":"26"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Street and Sidewalk Cleaning","c":"389"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Street Defect","c":"15"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Streetlights","c":"26"}
+,{"analysis_neighborhood":"McLaren Park","service_name":"Tree Maintenance","c":"31"}
+,{"analysis_neighborhood":"Mission","service_name":"311 Complaints","c":"6"}
+,{"analysis_neighborhood":"Mission","service_name":"Autonomous Vehicle Complaints","c":"94"}
+,{"analysis_neighborhood":"Mission","service_name":"Blocked Street and Sidewalk","c":"1014"}
+,{"analysis_neighborhood":"Mission","service_name":"Damage Property","c":"879"}
+,{"analysis_neighborhood":"Mission","service_name":"Encampment","c":"7497"}
+,{"analysis_neighborhood":"Mission","service_name":"General Request","c":"7845"}
+,{"analysis_neighborhood":"Mission","service_name":"Graffiti Private","c":"9803"}
+,{"analysis_neighborhood":"Mission","service_name":"Graffiti Public","c":"22874"}
+,{"analysis_neighborhood":"Mission","service_name":"Illegal Postings","c":"1137"}
+,{"analysis_neighborhood":"Mission","service_name":"Litter Receptacle Maintenance","c":"1463"}
+,{"analysis_neighborhood":"Mission","service_name":"MTA Parking Traffic Signs High Priority","c":"216"}
+,{"analysis_neighborhood":"Mission","service_name":"MTA Parking Traffic Signs Normal Priority","c":"1448"}
+,{"analysis_neighborhood":"Mission","service_name":"Muni Employee Feedback","c":"578"}
+,{"analysis_neighborhood":"Mission","service_name":"Muni Service Feedback","c":"553"}
+,{"analysis_neighborhood":"Mission","service_name":"Noise","c":"2064"}
+,{"analysis_neighborhood":"Mission","service_name":"Parking Enforcement","c":"21066"}
+,{"analysis_neighborhood":"Mission","service_name":"Residential Building","c":"370"}
+,{"analysis_neighborhood":"Mission","service_name":"RPD General","c":"1152"}
+,{"analysis_neighborhood":"Mission","service_name":"Sewer","c":"853"}
+,{"analysis_neighborhood":"Mission","service_name":"Shared Spaces Request","c":"96"}
+,{"analysis_neighborhood":"Mission","service_name":"Sidewalk and Curb","c":"1272"}
+,{"analysis_neighborhood":"Mission","service_name":"Street and Sidewalk Cleaning","c":"57871"}
+,{"analysis_neighborhood":"Mission","service_name":"Street Defect","c":"919"}
+,{"analysis_neighborhood":"Mission","service_name":"Streetlights","c":"435"}
+,{"analysis_neighborhood":"Mission","service_name":"Temporary Sign Applications","c":"16"}
+,{"analysis_neighborhood":"Mission","service_name":"Tree Maintenance","c":"1870"}
+,{"analysis_neighborhood":"Mission","service_name":"Waste of Water","c":"6"}
+,{"analysis_neighborhood":"Mission","service_name":"Water Quality","c":"28"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Autonomous Vehicle Complaints","c":"17"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Blocked Street and Sidewalk","c":"910"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Damage Property","c":"318"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Encampment","c":"628"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"General Request","c":"856"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Graffiti Private","c":"290"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Graffiti Public","c":"1896"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Illegal Postings","c":"33"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Litter Receptacle Maintenance","c":"175"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"MTA Parking Traffic Signs High Priority","c":"32"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"MTA Parking Traffic Signs Normal Priority","c":"194"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Muni Employee Feedback","c":"105"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Muni Service Feedback","c":"132"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Noise","c":"697"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Parking Enforcement","c":"1617"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Residential Building","c":"44"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"RPD General","c":"294"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Sewer","c":"90"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Shared Spaces Request","c":"15"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Sidewalk and Curb","c":"119"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Street and Sidewalk Cleaning","c":"3268"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Street Defect","c":"172"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Streetlights","c":"126"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Temporary Sign Applications","c":"4"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Tree Maintenance","c":"170"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Waste of Water","c":"3"}
+,{"analysis_neighborhood":"Mission Bay","service_name":"Water Quality","c":"3"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Autonomous Vehicle Complaints","c":"22"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Blocked Street and Sidewalk","c":"520"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Damage Property","c":"267"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Encampment","c":"1502"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"General Request","c":"2742"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Graffiti Private","c":"1841"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Graffiti Public","c":"2302"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Illegal Postings","c":"248"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Litter Receptacle Maintenance","c":"504"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"MTA Parking Traffic Signs High Priority","c":"54"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"MTA Parking Traffic Signs Normal Priority","c":"184"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Muni Employee Feedback","c":"134"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Muni Service Feedback","c":"177"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Noise","c":"705"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Parking Enforcement","c":"6741"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Residential Building","c":"399"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"RPD General","c":"87"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Sewer","c":"288"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Shared Spaces Request","c":"17"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Sidewalk and Curb","c":"269"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Street and Sidewalk Cleaning","c":"19180"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Street Defect","c":"794"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Streetlights","c":"96"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Temporary Sign Applications","c":"23"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Tree Maintenance","c":"551"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Waste of Water","c":"4"}
+,{"analysis_neighborhood":"Nob Hill","service_name":"Water Quality","c":"13"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"311 Complaints","c":"2"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Autonomous Vehicle Complaints","c":"7"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Blocked Street and Sidewalk","c":"158"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Charging Station Site Nomination","c":"2"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Damage Property","c":"150"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Encampment","c":"156"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"General Request","c":"898"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Graffiti Private","c":"256"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Graffiti Public","c":"1761"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Illegal Postings","c":"74"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Litter Receptacle Maintenance","c":"127"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"MTA Parking Traffic Signs High Priority","c":"64"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"MTA Parking Traffic Signs Normal Priority","c":"252"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Muni Employee Feedback","c":"43"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Muni Service Feedback","c":"98"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Noise","c":"192"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Parking Enforcement","c":"6586"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Residential Building","c":"69"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"RPD General","c":"174"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Sewer","c":"428"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Shared Spaces Request","c":"17"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Sidewalk and Curb","c":"256"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Street and Sidewalk Cleaning","c":"3677"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Street Defect","c":"326"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Streetlights","c":"90"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Temporary Sign Applications","c":"2"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Tree Maintenance","c":"643"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Waste of Water","c":"5"}
+,{"analysis_neighborhood":"Noe Valley","service_name":"Water Quality","c":"18"}
+,{"analysis_neighborhood":"North Beach","service_name":"311 Complaints","c":"3"}
+,{"analysis_neighborhood":"North Beach","service_name":"Autonomous Vehicle Complaints","c":"10"}
+,{"analysis_neighborhood":"North Beach","service_name":"Blocked Street and Sidewalk","c":"1415"}
+,{"analysis_neighborhood":"North Beach","service_name":"Damage Property","c":"118"}
+,{"analysis_neighborhood":"North Beach","service_name":"Encampment","c":"362"}
+,{"analysis_neighborhood":"North Beach","service_name":"General Request","c":"846"}
+,{"analysis_neighborhood":"North Beach","service_name":"Graffiti Private","c":"284"}
+,{"analysis_neighborhood":"North Beach","service_name":"Graffiti Public","c":"738"}
+,{"analysis_neighborhood":"North Beach","service_name":"Illegal Postings","c":"26"}
+,{"analysis_neighborhood":"North Beach","service_name":"Litter Receptacle Maintenance","c":"182"}
+,{"analysis_neighborhood":"North Beach","service_name":"MTA Parking Traffic Signs High Priority","c":"19"}
+,{"analysis_neighborhood":"North Beach","service_name":"MTA Parking Traffic Signs Normal Priority","c":"118"}
+,{"analysis_neighborhood":"North Beach","service_name":"Muni Employee Feedback","c":"74"}
+,{"analysis_neighborhood":"North Beach","service_name":"Muni Service Feedback","c":"73"}
+,{"analysis_neighborhood":"North Beach","service_name":"Noise","c":"311"}
+,{"analysis_neighborhood":"North Beach","service_name":"Parking Enforcement","c":"2194"}
+,{"analysis_neighborhood":"North Beach","service_name":"Residential Building","c":"46"}
+,{"analysis_neighborhood":"North Beach","service_name":"RPD General","c":"198"}
+,{"analysis_neighborhood":"North Beach","service_name":"Sewer","c":"207"}
+,{"analysis_neighborhood":"North Beach","service_name":"Shared Spaces Request","c":"16"}
+,{"analysis_neighborhood":"North Beach","service_name":"Sidewalk and Curb","c":"136"}
+,{"analysis_neighborhood":"North Beach","service_name":"Street and Sidewalk Cleaning","c":"5313"}
+,{"analysis_neighborhood":"North Beach","service_name":"Street Defect","c":"151"}
+,{"analysis_neighborhood":"North Beach","service_name":"Streetlights","c":"75"}
+,{"analysis_neighborhood":"North Beach","service_name":"Temporary Sign Applications","c":"8"}
+,{"analysis_neighborhood":"North Beach","service_name":"Tree Maintenance","c":"269"}
+,{"analysis_neighborhood":"North Beach","service_name":"Waste of Water","c":"1"}
+,{"analysis_neighborhood":"North Beach","service_name":"Water Quality","c":"7"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Autonomous Vehicle Complaints","c":"2"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Blocked Street and Sidewalk","c":"49"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Damage Property","c":"64"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Encampment","c":"140"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"General Request","c":"897"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Graffiti Private","c":"132"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Graffiti Public","c":"640"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Illegal Postings","c":"12"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Litter Receptacle Maintenance","c":"183"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"MTA Parking Traffic Signs High Priority","c":"111"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"MTA Parking Traffic Signs Normal Priority","c":"126"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Muni Employee Feedback","c":"217"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Muni Service Feedback","c":"37"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Noise","c":"872"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Parking Enforcement","c":"5320"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Residential Building","c":"56"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"RPD General","c":"153"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Sewer","c":"214"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Shared Spaces Request","c":"6"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Sidewalk and Curb","c":"211"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Street and Sidewalk Cleaning","c":"4475"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Street Defect","c":"152"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Streetlights","c":"97"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Tree Maintenance","c":"363"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Waste of Water","c":"8"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","service_name":"Water Quality","c":"17"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"311 Complaints","c":"4"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Autonomous Vehicle Complaints","c":"4"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Blocked Street and Sidewalk","c":"92"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Damage Property","c":"101"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Encampment","c":"184"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"General Request","c":"710"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Graffiti Private","c":"296"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Graffiti Public","c":"1016"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Illegal Postings","c":"39"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Litter Receptacle Maintenance","c":"139"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"MTA Parking Traffic Signs High Priority","c":"43"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"MTA Parking Traffic Signs Normal Priority","c":"140"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Muni Employee Feedback","c":"52"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Muni Service Feedback","c":"48"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Noise","c":"224"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Parking Enforcement","c":"4861"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Residential Building","c":"59"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"RPD General","c":"152"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Sewer","c":"335"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Shared Spaces Request","c":"8"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Sidewalk and Curb","c":"226"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Street and Sidewalk Cleaning","c":"5231"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Street Defect","c":"248"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Streetlights","c":"92"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Temporary Sign Applications","c":"1"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Tree Maintenance","c":"393"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Waste of Water","c":"3"}
+,{"analysis_neighborhood":"Outer Mission","service_name":"Water Quality","c":"3"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"311 Complaints","c":"3"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Autonomous Vehicle Complaints","c":"8"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Blocked Street and Sidewalk","c":"186"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Damage Property","c":"393"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Encampment","c":"384"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"General Request","c":"1347"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Graffiti Private","c":"278"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Graffiti Public","c":"1355"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Illegal Postings","c":"95"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Litter Receptacle Maintenance","c":"392"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"MTA Parking Traffic Signs High Priority","c":"79"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"MTA Parking Traffic Signs Normal Priority","c":"208"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Muni Employee Feedback","c":"148"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Muni Service Feedback","c":"221"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Noise","c":"400"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Parking Enforcement","c":"8578"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Residential Building","c":"131"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"RPD General","c":"286"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Sewer","c":"663"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Shared Spaces Request","c":"18"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Sidewalk and Curb","c":"347"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Street and Sidewalk Cleaning","c":"11014"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Street Defect","c":"342"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Streetlights","c":"168"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Temporary Sign Applications","c":"9"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Tree Maintenance","c":"445"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Waste of Water","c":"3"}
+,{"analysis_neighborhood":"Outer Richmond","service_name":"Water Quality","c":"28"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Autonomous Vehicle Complaints","c":"8"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Blocked Street and Sidewalk","c":"235"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Damage Property","c":"188"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Encampment","c":"441"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"General Request","c":"1220"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Graffiti Private","c":"196"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Graffiti Public","c":"1159"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Illegal Postings","c":"230"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Litter Receptacle Maintenance","c":"192"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"MTA Parking Traffic Signs High Priority","c":"42"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"MTA Parking Traffic Signs Normal Priority","c":"230"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Muni Employee Feedback","c":"95"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Muni Service Feedback","c":"112"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Noise","c":"312"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Parking Enforcement","c":"5636"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Residential Building","c":"161"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"RPD General","c":"311"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Sewer","c":"319"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Shared Spaces Request","c":"14"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Sidewalk and Curb","c":"260"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Street and Sidewalk Cleaning","c":"5999"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Street Defect","c":"302"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Streetlights","c":"53"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Temporary Sign Applications","c":"35"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Tree Maintenance","c":"507"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Waste of Water","c":"3"}
+,{"analysis_neighborhood":"Pacific Heights","service_name":"Water Quality","c":"8"}
+,{"analysis_neighborhood":"Portola","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"Portola","service_name":"Autonomous Vehicle Complaints","c":"2"}
+,{"analysis_neighborhood":"Portola","service_name":"Blocked Street and Sidewalk","c":"63"}
+,{"analysis_neighborhood":"Portola","service_name":"Damage Property","c":"84"}
+,{"analysis_neighborhood":"Portola","service_name":"Encampment","c":"199"}
+,{"analysis_neighborhood":"Portola","service_name":"General Request","c":"498"}
+,{"analysis_neighborhood":"Portola","service_name":"Graffiti Private","c":"178"}
+,{"analysis_neighborhood":"Portola","service_name":"Graffiti Public","c":"714"}
+,{"analysis_neighborhood":"Portola","service_name":"Illegal Postings","c":"8"}
+,{"analysis_neighborhood":"Portola","service_name":"Litter Receptacle Maintenance","c":"82"}
+,{"analysis_neighborhood":"Portola","service_name":"MTA Parking Traffic Signs High Priority","c":"17"}
+,{"analysis_neighborhood":"Portola","service_name":"MTA Parking Traffic Signs Normal Priority","c":"57"}
+,{"analysis_neighborhood":"Portola","service_name":"Muni Employee Feedback","c":"97"}
+,{"analysis_neighborhood":"Portola","service_name":"Muni Service Feedback","c":"63"}
+,{"analysis_neighborhood":"Portola","service_name":"Noise","c":"108"}
+,{"analysis_neighborhood":"Portola","service_name":"Parking Enforcement","c":"3491"}
+,{"analysis_neighborhood":"Portola","service_name":"Residential Building","c":"28"}
+,{"analysis_neighborhood":"Portola","service_name":"RPD General","c":"89"}
+,{"analysis_neighborhood":"Portola","service_name":"Sewer","c":"152"}
+,{"analysis_neighborhood":"Portola","service_name":"Shared Spaces Request","c":"3"}
+,{"analysis_neighborhood":"Portola","service_name":"Sidewalk and Curb","c":"211"}
+,{"analysis_neighborhood":"Portola","service_name":"Street and Sidewalk Cleaning","c":"6976"}
+,{"analysis_neighborhood":"Portola","service_name":"Street Defect","c":"120"}
+,{"analysis_neighborhood":"Portola","service_name":"Streetlights","c":"109"}
+,{"analysis_neighborhood":"Portola","service_name":"Tree Maintenance","c":"301"}
+,{"analysis_neighborhood":"Portola","service_name":"Waste of Water","c":"2"}
+,{"analysis_neighborhood":"Portola","service_name":"Water Quality","c":"7"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Autonomous Vehicle Complaints","c":"16"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Blocked Street and Sidewalk","c":"305"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Damage Property","c":"164"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Encampment","c":"592"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"General Request","c":"765"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Graffiti Private","c":"402"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Graffiti Public","c":"1722"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Illegal Postings","c":"45"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Litter Receptacle Maintenance","c":"140"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"MTA Parking Traffic Signs High Priority","c":"47"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"MTA Parking Traffic Signs Normal Priority","c":"230"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Muni Employee Feedback","c":"48"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Muni Service Feedback","c":"67"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Noise","c":"240"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Parking Enforcement","c":"2418"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Residential Building","c":"51"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"RPD General","c":"211"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Sewer","c":"283"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Shared Spaces Request","c":"8"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Sidewalk and Curb","c":"319"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Street and Sidewalk Cleaning","c":"3149"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Street Defect","c":"204"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Streetlights","c":"98"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Temporary Sign Applications","c":"3"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Tree Maintenance","c":"296"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Waste of Water","c":"3"}
+,{"analysis_neighborhood":"Potrero Hill","service_name":"Water Quality","c":"17"}
+,{"analysis_neighborhood":"Presidio","service_name":"311 Complaints","c":"6"}
+,{"analysis_neighborhood":"Presidio","service_name":"Autonomous Vehicle Complaints","c":"7"}
+,{"analysis_neighborhood":"Presidio","service_name":"Blocked Street and Sidewalk","c":"17"}
+,{"analysis_neighborhood":"Presidio","service_name":"Damage Property","c":"13"}
+,{"analysis_neighborhood":"Presidio","service_name":"Encampment","c":"19"}
+,{"analysis_neighborhood":"Presidio","service_name":"General Request","c":"56"}
+,{"analysis_neighborhood":"Presidio","service_name":"Graffiti Private","c":"10"}
+,{"analysis_neighborhood":"Presidio","service_name":"Graffiti Public","c":"142"}
+,{"analysis_neighborhood":"Presidio","service_name":"Illegal Postings","c":"11"}
+,{"analysis_neighborhood":"Presidio","service_name":"Litter Receptacle Maintenance","c":"23"}
+,{"analysis_neighborhood":"Presidio","service_name":"MTA Parking Traffic Signs High Priority","c":"3"}
+,{"analysis_neighborhood":"Presidio","service_name":"MTA Parking Traffic Signs Normal Priority","c":"18"}
+,{"analysis_neighborhood":"Presidio","service_name":"Muni Employee Feedback","c":"10"}
+,{"analysis_neighborhood":"Presidio","service_name":"Muni Service Feedback","c":"13"}
+,{"analysis_neighborhood":"Presidio","service_name":"Noise","c":"4"}
+,{"analysis_neighborhood":"Presidio","service_name":"Parking Enforcement","c":"153"}
+,{"analysis_neighborhood":"Presidio","service_name":"Residential Building","c":"5"}
+,{"analysis_neighborhood":"Presidio","service_name":"RPD General","c":"88"}
+,{"analysis_neighborhood":"Presidio","service_name":"Sewer","c":"9"}
+,{"analysis_neighborhood":"Presidio","service_name":"Sidewalk and Curb","c":"10"}
+,{"analysis_neighborhood":"Presidio","service_name":"Street and Sidewalk Cleaning","c":"158"}
+,{"analysis_neighborhood":"Presidio","service_name":"Street Defect","c":"4"}
+,{"analysis_neighborhood":"Presidio","service_name":"Streetlights","c":"6"}
+,{"analysis_neighborhood":"Presidio","service_name":"Tree Maintenance","c":"8"}
+,{"analysis_neighborhood":"Presidio","service_name":"Water Quality","c":"2"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Autonomous Vehicle Complaints","c":"11"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Blocked Street and Sidewalk","c":"110"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Damage Property","c":"107"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Encampment","c":"94"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"General Request","c":"433"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Graffiti Private","c":"182"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Graffiti Public","c":"548"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Illegal Postings","c":"36"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Litter Receptacle Maintenance","c":"85"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"MTA Parking Traffic Signs High Priority","c":"33"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"MTA Parking Traffic Signs Normal Priority","c":"86"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Muni Employee Feedback","c":"34"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Muni Service Feedback","c":"82"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Noise","c":"82"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Parking Enforcement","c":"1811"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Residential Building","c":"57"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"RPD General","c":"57"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Sewer","c":"125"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Shared Spaces Request","c":"1"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Sidewalk and Curb","c":"112"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Street and Sidewalk Cleaning","c":"2411"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Street Defect","c":"120"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Streetlights","c":"34"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Temporary Sign Applications","c":"5"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Tree Maintenance","c":"204"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Waste of Water","c":"1"}
+,{"analysis_neighborhood":"Presidio Heights","service_name":"Water Quality","c":"4"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Autonomous Vehicle Complaints","c":"12"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Blocked Street and Sidewalk","c":"642"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Damage Property","c":"144"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Encampment","c":"268"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"General Request","c":"885"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Graffiti Private","c":"347"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Graffiti Public","c":"695"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Illegal Postings","c":"121"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Litter Receptacle Maintenance","c":"192"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"MTA Parking Traffic Signs High Priority","c":"30"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"MTA Parking Traffic Signs Normal Priority","c":"112"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Muni Employee Feedback","c":"122"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Muni Service Feedback","c":"183"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Noise","c":"300"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Parking Enforcement","c":"3526"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Residential Building","c":"73"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"RPD General","c":"205"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Sewer","c":"254"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Shared Spaces Request","c":"29"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Sidewalk and Curb","c":"354"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Street and Sidewalk Cleaning","c":"6160"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Street Defect","c":"215"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Streetlights","c":"83"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Temporary Sign Applications","c":"22"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Tree Maintenance","c":"442"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Waste of Water","c":"2"}
+,{"analysis_neighborhood":"Russian Hill","service_name":"Water Quality","c":"2"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Blocked Street and Sidewalk","c":"15"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Damage Property","c":"6"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Encampment","c":"13"}
+,{"analysis_neighborhood":"Seacliff","service_name":"General Request","c":"83"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Graffiti Private","c":"5"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Graffiti Public","c":"93"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Illegal Postings","c":"2"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Litter Receptacle Maintenance","c":"7"}
+,{"analysis_neighborhood":"Seacliff","service_name":"MTA Parking Traffic Signs High Priority","c":"12"}
+,{"analysis_neighborhood":"Seacliff","service_name":"MTA Parking Traffic Signs Normal Priority","c":"28"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Muni Employee Feedback","c":"3"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Muni Service Feedback","c":"3"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Noise","c":"9"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Parking Enforcement","c":"376"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Residential Building","c":"4"}
+,{"analysis_neighborhood":"Seacliff","service_name":"RPD General","c":"17"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Sewer","c":"45"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Sidewalk and Curb","c":"31"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Street and Sidewalk Cleaning","c":"175"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Street Defect","c":"16"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Streetlights","c":"33"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Tree Maintenance","c":"36"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Waste of Water","c":"2"}
+,{"analysis_neighborhood":"Seacliff","service_name":"Water Quality","c":"2"}
+,{"analysis_neighborhood":"South of Market","service_name":"311 Complaints","c":"6"}
+,{"analysis_neighborhood":"South of Market","service_name":"Autonomous Vehicle Complaints","c":"41"}
+,{"analysis_neighborhood":"South of Market","service_name":"Blocked Street and Sidewalk","c":"1246"}
+,{"analysis_neighborhood":"South of Market","service_name":"Damage Property","c":"496"}
+,{"analysis_neighborhood":"South of Market","service_name":"Encampment","c":"6843"}
+,{"analysis_neighborhood":"South of Market","service_name":"General Request","c":"6428"}
+,{"analysis_neighborhood":"South of Market","service_name":"Graffiti Private","c":"2391"}
+,{"analysis_neighborhood":"South of Market","service_name":"Graffiti Public","c":"3027"}
+,{"analysis_neighborhood":"South of Market","service_name":"Illegal Postings","c":"154"}
+,{"analysis_neighborhood":"South of Market","service_name":"Litter Receptacle Maintenance","c":"662"}
+,{"analysis_neighborhood":"South of Market","service_name":"MTA Parking Traffic Signs High Priority","c":"78"}
+,{"analysis_neighborhood":"South of Market","service_name":"MTA Parking Traffic Signs Normal Priority","c":"313"}
+,{"analysis_neighborhood":"South of Market","service_name":"Muni Employee Feedback","c":"460"}
+,{"analysis_neighborhood":"South of Market","service_name":"Muni Service Feedback","c":"283"}
+,{"analysis_neighborhood":"South of Market","service_name":"Noise","c":"1129"}
+,{"analysis_neighborhood":"South of Market","service_name":"Parking Enforcement","c":"5430"}
+,{"analysis_neighborhood":"South of Market","service_name":"Residential Building","c":"261"}
+,{"analysis_neighborhood":"South of Market","service_name":"RPD General","c":"193"}
+,{"analysis_neighborhood":"South of Market","service_name":"Sewer","c":"559"}
+,{"analysis_neighborhood":"South of Market","service_name":"Shared Spaces Request","c":"31"}
+,{"analysis_neighborhood":"South of Market","service_name":"Sidewalk and Curb","c":"594"}
+,{"analysis_neighborhood":"South of Market","service_name":"Street and Sidewalk Cleaning","c":"23570"}
+,{"analysis_neighborhood":"South of Market","service_name":"Street Defect","c":"551"}
+,{"analysis_neighborhood":"South of Market","service_name":"Streetlights","c":"270"}
+,{"analysis_neighborhood":"South of Market","service_name":"Temporary Sign Applications","c":"11"}
+,{"analysis_neighborhood":"South of Market","service_name":"Tree Maintenance","c":"1082"}
+,{"analysis_neighborhood":"South of Market","service_name":"Waste of Water","c":"6"}
+,{"analysis_neighborhood":"South of Market","service_name":"Water Quality","c":"5"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"311 Complaints","c":"4"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Autonomous Vehicle Complaints","c":"10"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Blocked Street and Sidewalk","c":"270"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Damage Property","c":"496"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Encampment","c":"374"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"General Request","c":"2028"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Graffiti Private","c":"557"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Graffiti Public","c":"2826"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Illegal Postings","c":"119"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Litter Receptacle Maintenance","c":"421"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"MTA Parking Traffic Signs High Priority","c":"133"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"MTA Parking Traffic Signs Normal Priority","c":"365"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Muni Employee Feedback","c":"237"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Muni Service Feedback","c":"311"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Noise","c":"497"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Parking Enforcement","c":"9805"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Residential Building","c":"138"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"RPD General","c":"765"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Sewer","c":"806"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Shared Spaces Request","c":"33"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Sidewalk and Curb","c":"1048"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Street and Sidewalk Cleaning","c":"10380"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Street Defect","c":"503"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Streetlights","c":"422"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Temporary Sign Applications","c":"4"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Tree Maintenance","c":"762"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Waste of Water","c":"2"}
+,{"analysis_neighborhood":"Sunset/Parkside","service_name":"Water Quality","c":"65"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"311 Complaints","c":"8"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Autonomous Vehicle Complaints","c":"28"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Blocked Street and Sidewalk","c":"530"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Damage Property","c":"406"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Encampment","c":"4380"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"General Request","c":"3914"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Graffiti Private","c":"1179"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Graffiti Public","c":"1673"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Illegal Postings","c":"43"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Litter Receptacle Maintenance","c":"684"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"MTA Parking Traffic Signs High Priority","c":"59"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"MTA Parking Traffic Signs Normal Priority","c":"165"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Muni Employee Feedback","c":"258"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Muni Service Feedback","c":"241"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Noise","c":"2964"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Parking Enforcement","c":"3069"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Residential Building","c":"925"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"RPD General","c":"419"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Sewer","c":"256"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Shared Spaces Request","c":"34"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Sidewalk and Curb","c":"430"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Street and Sidewalk Cleaning","c":"26941"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Street Defect","c":"628"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Streetlights","c":"241"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Temporary Sign Applications","c":"5"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Tree Maintenance","c":"523"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Waste of Water","c":"5"}
+,{"analysis_neighborhood":"Tenderloin","service_name":"Water Quality","c":"12"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Blocked Street and Sidewalk","c":"3"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Damage Property","c":"26"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Encampment","c":"7"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"General Request","c":"59"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Graffiti Private","c":"2"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Graffiti Public","c":"50"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Illegal Postings","c":"6"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Litter Receptacle Maintenance","c":"6"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"MTA Parking Traffic Signs High Priority","c":"44"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"MTA Parking Traffic Signs Normal Priority","c":"11"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Muni Employee Feedback","c":"4"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Muni Service Feedback","c":"5"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Noise","c":"80"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Parking Enforcement","c":"227"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Residential Building","c":"16"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"RPD General","c":"30"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Sewer","c":"40"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Shared Spaces Request","c":"1"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Sidewalk and Curb","c":"24"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Street and Sidewalk Cleaning","c":"80"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Street Defect","c":"14"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Streetlights","c":"164"}
+,{"analysis_neighborhood":"Treasure Island","service_name":"Tree Maintenance","c":"41"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Blocked Street and Sidewalk","c":"50"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Damage Property","c":"29"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Encampment","c":"25"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"General Request","c":"242"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Graffiti Private","c":"105"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Graffiti Public","c":"575"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Illegal Postings","c":"15"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Litter Receptacle Maintenance","c":"39"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"MTA Parking Traffic Signs High Priority","c":"15"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"MTA Parking Traffic Signs Normal Priority","c":"85"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Muni Employee Feedback","c":"13"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Muni Service Feedback","c":"37"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Noise","c":"71"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Parking Enforcement","c":"924"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Residential Building","c":"31"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"RPD General","c":"88"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Sewer","c":"108"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Shared Spaces Request","c":"5"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Sidewalk and Curb","c":"117"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Street and Sidewalk Cleaning","c":"705"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Street Defect","c":"68"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Streetlights","c":"29"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Tree Maintenance","c":"112"}
+,{"analysis_neighborhood":"Twin Peaks","service_name":"Water Quality","c":"8"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Autonomous Vehicle Complaints","c":"1"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Blocked Street and Sidewalk","c":"48"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Damage Property","c":"27"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Encampment","c":"22"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"General Request","c":"377"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Graffiti Private","c":"36"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Graffiti Public","c":"184"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Illegal Postings","c":"3"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Litter Receptacle Maintenance","c":"97"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"MTA Parking Traffic Signs High Priority","c":"3"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"MTA Parking Traffic Signs Normal Priority","c":"21"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Muni Employee Feedback","c":"53"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Muni Service Feedback","c":"71"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Noise","c":"74"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Parking Enforcement","c":"2136"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Residential Building","c":"66"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"RPD General","c":"68"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Sewer","c":"172"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Shared Spaces Request","c":"2"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Sidewalk and Curb","c":"184"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Street and Sidewalk Cleaning","c":"3099"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Street Defect","c":"95"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Streetlights","c":"77"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Tree Maintenance","c":"177"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Waste of Water","c":"3"}
+,{"analysis_neighborhood":"Visitacion Valley","service_name":"Water Quality","c":"7"}
+,{"analysis_neighborhood":"Western Addition","service_name":"311 Complaints","c":"1"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Autonomous Vehicle Complaints","c":"23"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Blocked Street and Sidewalk","c":"219"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Damage Property","c":"256"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Encampment","c":"1262"}
+,{"analysis_neighborhood":"Western Addition","service_name":"General Request","c":"1254"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Graffiti Private","c":"1025"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Graffiti Public","c":"2337"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Illegal Postings","c":"220"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Litter Receptacle Maintenance","c":"190"}
+,{"analysis_neighborhood":"Western Addition","service_name":"MTA Parking Traffic Signs High Priority","c":"25"}
+,{"analysis_neighborhood":"Western Addition","service_name":"MTA Parking Traffic Signs Normal Priority","c":"191"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Muni Employee Feedback","c":"187"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Muni Service Feedback","c":"175"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Noise","c":"1016"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Parking Enforcement","c":"2290"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Residential Building","c":"209"}
+,{"analysis_neighborhood":"Western Addition","service_name":"RPD General","c":"284"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Sewer","c":"310"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Shared Spaces Request","c":"7"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Sidewalk and Curb","c":"230"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Street and Sidewalk Cleaning","c":"10842"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Street Defect","c":"310"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Streetlights","c":"125"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Temporary Sign Applications","c":"10"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Tree Maintenance","c":"543"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Waste of Water","c":"3"}
+,{"analysis_neighborhood":"Western Addition","service_name":"Water Quality","c":"1"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"311 Complaints","c":"3"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Autonomous Vehicle Complaints","c":"16"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Blocked Street and Sidewalk","c":"235"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Damage Property","c":"298"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Encampment","c":"137"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"General Request","c":"1484"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Graffiti Private","c":"720"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Graffiti Public","c":"2838"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Illegal Postings","c":"114"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Litter Receptacle Maintenance","c":"247"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"MTA Parking Traffic Signs High Priority","c":"104"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"MTA Parking Traffic Signs Normal Priority","c":"427"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Muni Employee Feedback","c":"164"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Muni Service Feedback","c":"187"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Noise","c":"189"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Parking Enforcement","c":"4208"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Residential Building","c":"67"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"RPD General","c":"226"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Sewer","c":"539"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Shared Spaces Request","c":"24"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Sidewalk and Curb","c":"637"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Street and Sidewalk Cleaning","c":"4298"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Street Defect","c":"577"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Streetlights","c":"282"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Temporary Sign Applications","c":"1"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Tree Maintenance","c":"840"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Waste of Water","c":"15"}
+,{"analysis_neighborhood":"West of Twin Peaks","service_name":"Water Quality","c":"41"}
+,{"service_name":"311 Complaints","c":"16"}
+,{"service_name":"Autonomous Vehicle Complaints","c":"152"}
+,{"service_name":"Blocked Street and Sidewalk","c":"20"}
+,{"service_name":"Citations Payment Status","c":"78"}
+,{"service_name":"Citations Protest Status","c":"74"}
+,{"service_name":"Citations Questions Comments","c":"163"}
+,{"service_name":"Damage Property","c":"7"}
+,{"service_name":"Encampment","c":"16"}
+,{"service_name":"General Request","c":"2676"}
+,{"service_name":"Graffiti Private","c":"26"}
+,{"service_name":"Graffiti Public","c":"55"}
+,{"service_name":"Litter Receptacle Maintenance","c":"383"}
+,{"service_name":"MTA Parking Traffic Signs High Priority","c":"1"}
+,{"service_name":"MTA Parking Traffic Signs Normal Priority","c":"48"}
+,{"service_name":"Muni Employee Feedback","c":"1187"}
+,{"service_name":"Muni Service Feedback","c":"1136"}
+,{"service_name":"Noise","c":"10"}
+,{"service_name":"OOC Feedback","c":"90"}
+,{"service_name":"Parking Enforcement","c":"395"}
+,{"service_name":"Records Request","c":"2"}
+,{"service_name":"Residential Building","c":"3"}
+,{"service_name":"RPD General","c":"15"}
+,{"service_name":"RPP Application Status","c":"46"}
+,{"service_name":"RPP Questions Comments","c":"27"}
+,{"service_name":"Service Request Copy","c":"4"}
+,{"service_name":"Sewer","c":"10"}
+,{"service_name":"Shared Spaces Request","c":"1"}
+,{"service_name":"Sidewalk and Curb","c":"6"}
+,{"service_name":"Street and Sidewalk Cleaning","c":"4090"}
+,{"service_name":"Street Defect","c":"25"}
+,{"service_name":"Streetlights","c":"35"}
+,{"service_name":"Taxi Complaint","c":"380"}
+,{"service_name":"Taxi Compliment","c":"18"}
+,{"service_name":"Tree Maintenance","c":"4"}
+,{"service_name":"TTX General","c":"2"}
+,{"service_name":"Volunteer Programs","c":"48"}
+,{"service_name":"Water Quality","c":"1"}]

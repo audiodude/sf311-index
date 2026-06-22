@@ -1,0 +1,546 @@
+[{"analysis_neighborhood":"Bayview Hunters Point","ym":"2025-06-01T00:00:00.000","c":"1313"}
+,{"analysis_neighborhood":"Bayview Hunters Point","ym":"2025-07-01T00:00:00.000","c":"4225"}
+,{"analysis_neighborhood":"Bayview Hunters Point","ym":"2025-08-01T00:00:00.000","c":"4444"}
+,{"analysis_neighborhood":"Bayview Hunters Point","ym":"2025-09-01T00:00:00.000","c":"4409"}
+,{"analysis_neighborhood":"Bayview Hunters Point","ym":"2025-10-01T00:00:00.000","c":"3703"}
+,{"analysis_neighborhood":"Bayview Hunters Point","ym":"2025-11-01T00:00:00.000","c":"3651"}
+,{"analysis_neighborhood":"Bayview Hunters Point","ym":"2025-12-01T00:00:00.000","c":"3521"}
+,{"analysis_neighborhood":"Bayview Hunters Point","ym":"2026-01-01T00:00:00.000","c":"3770"}
+,{"analysis_neighborhood":"Bayview Hunters Point","ym":"2026-02-01T00:00:00.000","c":"3375"}
+,{"analysis_neighborhood":"Bayview Hunters Point","ym":"2026-03-01T00:00:00.000","c":"3656"}
+,{"analysis_neighborhood":"Bayview Hunters Point","ym":"2026-04-01T00:00:00.000","c":"3195"}
+,{"analysis_neighborhood":"Bayview Hunters Point","ym":"2026-05-01T00:00:00.000","c":"3101"}
+,{"analysis_neighborhood":"Bayview Hunters Point","ym":"2026-06-01T00:00:00.000","c":"1940"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2025-06-01T00:00:00.000","c":"1053"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2025-07-01T00:00:00.000","c":"2746"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2025-08-01T00:00:00.000","c":"2371"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2025-09-01T00:00:00.000","c":"2194"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2025-10-01T00:00:00.000","c":"1898"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2025-11-01T00:00:00.000","c":"1832"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2025-12-01T00:00:00.000","c":"1938"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2026-01-01T00:00:00.000","c":"2038"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2026-02-01T00:00:00.000","c":"1938"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2026-03-01T00:00:00.000","c":"2103"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2026-04-01T00:00:00.000","c":"2148"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2026-05-01T00:00:00.000","c":"2406"}
+,{"analysis_neighborhood":"Bernal Heights","ym":"2026-06-01T00:00:00.000","c":"1421"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2025-06-01T00:00:00.000","c":"953"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2025-07-01T00:00:00.000","c":"3193"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2025-08-01T00:00:00.000","c":"2876"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2025-09-01T00:00:00.000","c":"3049"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2025-10-01T00:00:00.000","c":"3288"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2025-11-01T00:00:00.000","c":"2577"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2025-12-01T00:00:00.000","c":"2388"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2026-01-01T00:00:00.000","c":"3171"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2026-02-01T00:00:00.000","c":"2672"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2026-03-01T00:00:00.000","c":"3428"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2026-04-01T00:00:00.000","c":"3023"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2026-05-01T00:00:00.000","c":"3203"}
+,{"analysis_neighborhood":"Castro/Upper Market","ym":"2026-06-01T00:00:00.000","c":"2213"}
+,{"analysis_neighborhood":"Chinatown","ym":"2025-06-01T00:00:00.000","c":"304"}
+,{"analysis_neighborhood":"Chinatown","ym":"2025-07-01T00:00:00.000","c":"1042"}
+,{"analysis_neighborhood":"Chinatown","ym":"2025-08-01T00:00:00.000","c":"1145"}
+,{"analysis_neighborhood":"Chinatown","ym":"2025-09-01T00:00:00.000","c":"861"}
+,{"analysis_neighborhood":"Chinatown","ym":"2025-10-01T00:00:00.000","c":"882"}
+,{"analysis_neighborhood":"Chinatown","ym":"2025-11-01T00:00:00.000","c":"735"}
+,{"analysis_neighborhood":"Chinatown","ym":"2025-12-01T00:00:00.000","c":"808"}
+,{"analysis_neighborhood":"Chinatown","ym":"2026-01-01T00:00:00.000","c":"914"}
+,{"analysis_neighborhood":"Chinatown","ym":"2026-02-01T00:00:00.000","c":"816"}
+,{"analysis_neighborhood":"Chinatown","ym":"2026-03-01T00:00:00.000","c":"1059"}
+,{"analysis_neighborhood":"Chinatown","ym":"2026-04-01T00:00:00.000","c":"977"}
+,{"analysis_neighborhood":"Chinatown","ym":"2026-05-01T00:00:00.000","c":"1202"}
+,{"analysis_neighborhood":"Chinatown","ym":"2026-06-01T00:00:00.000","c":"747"}
+,{"analysis_neighborhood":"Excelsior","ym":"2025-06-01T00:00:00.000","c":"460"}
+,{"analysis_neighborhood":"Excelsior","ym":"2025-07-01T00:00:00.000","c":"1664"}
+,{"analysis_neighborhood":"Excelsior","ym":"2025-08-01T00:00:00.000","c":"2022"}
+,{"analysis_neighborhood":"Excelsior","ym":"2025-09-01T00:00:00.000","c":"1837"}
+,{"analysis_neighborhood":"Excelsior","ym":"2025-10-01T00:00:00.000","c":"1631"}
+,{"analysis_neighborhood":"Excelsior","ym":"2025-11-01T00:00:00.000","c":"1507"}
+,{"analysis_neighborhood":"Excelsior","ym":"2025-12-01T00:00:00.000","c":"1579"}
+,{"analysis_neighborhood":"Excelsior","ym":"2026-01-01T00:00:00.000","c":"1800"}
+,{"analysis_neighborhood":"Excelsior","ym":"2026-02-01T00:00:00.000","c":"1374"}
+,{"analysis_neighborhood":"Excelsior","ym":"2026-03-01T00:00:00.000","c":"1440"}
+,{"analysis_neighborhood":"Excelsior","ym":"2026-04-01T00:00:00.000","c":"1425"}
+,{"analysis_neighborhood":"Excelsior","ym":"2026-05-01T00:00:00.000","c":"1540"}
+,{"analysis_neighborhood":"Excelsior","ym":"2026-06-01T00:00:00.000","c":"906"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2025-06-01T00:00:00.000","c":"780"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2025-07-01T00:00:00.000","c":"3028"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2025-08-01T00:00:00.000","c":"3161"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2025-09-01T00:00:00.000","c":"3035"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2025-10-01T00:00:00.000","c":"2936"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2025-11-01T00:00:00.000","c":"2267"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2025-12-01T00:00:00.000","c":"2654"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2026-01-01T00:00:00.000","c":"2242"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2026-02-01T00:00:00.000","c":"2358"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2026-03-01T00:00:00.000","c":"2867"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2026-04-01T00:00:00.000","c":"2383"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2026-05-01T00:00:00.000","c":"2642"}
+,{"analysis_neighborhood":"Financial District/South Beach","ym":"2026-06-01T00:00:00.000","c":"1684"}
+,{"analysis_neighborhood":"Glen Park","ym":"2025-06-01T00:00:00.000","c":"123"}
+,{"analysis_neighborhood":"Glen Park","ym":"2025-07-01T00:00:00.000","c":"1192"}
+,{"analysis_neighborhood":"Glen Park","ym":"2025-08-01T00:00:00.000","c":"1221"}
+,{"analysis_neighborhood":"Glen Park","ym":"2025-09-01T00:00:00.000","c":"679"}
+,{"analysis_neighborhood":"Glen Park","ym":"2025-10-01T00:00:00.000","c":"615"}
+,{"analysis_neighborhood":"Glen Park","ym":"2025-11-01T00:00:00.000","c":"743"}
+,{"analysis_neighborhood":"Glen Park","ym":"2025-12-01T00:00:00.000","c":"464"}
+,{"analysis_neighborhood":"Glen Park","ym":"2026-01-01T00:00:00.000","c":"553"}
+,{"analysis_neighborhood":"Glen Park","ym":"2026-02-01T00:00:00.000","c":"546"}
+,{"analysis_neighborhood":"Glen Park","ym":"2026-03-01T00:00:00.000","c":"529"}
+,{"analysis_neighborhood":"Glen Park","ym":"2026-04-01T00:00:00.000","c":"507"}
+,{"analysis_neighborhood":"Glen Park","ym":"2026-05-01T00:00:00.000","c":"449"}
+,{"analysis_neighborhood":"Glen Park","ym":"2026-06-01T00:00:00.000","c":"346"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2025-06-01T00:00:00.000","c":"261"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2025-07-01T00:00:00.000","c":"881"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2025-08-01T00:00:00.000","c":"1013"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2025-09-01T00:00:00.000","c":"747"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2025-10-01T00:00:00.000","c":"820"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2025-11-01T00:00:00.000","c":"564"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2025-12-01T00:00:00.000","c":"614"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2026-01-01T00:00:00.000","c":"665"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2026-02-01T00:00:00.000","c":"514"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2026-03-01T00:00:00.000","c":"662"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2026-04-01T00:00:00.000","c":"530"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2026-05-01T00:00:00.000","c":"819"}
+,{"analysis_neighborhood":"Golden Gate Park","ym":"2026-06-01T00:00:00.000","c":"447"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2025-06-01T00:00:00.000","c":"1024"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2025-07-01T00:00:00.000","c":"3084"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2025-08-01T00:00:00.000","c":"2653"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2025-09-01T00:00:00.000","c":"2643"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2025-10-01T00:00:00.000","c":"2703"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2025-11-01T00:00:00.000","c":"2239"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2025-12-01T00:00:00.000","c":"2314"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2026-01-01T00:00:00.000","c":"3012"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2026-02-01T00:00:00.000","c":"2246"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2026-03-01T00:00:00.000","c":"2491"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2026-04-01T00:00:00.000","c":"2397"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2026-05-01T00:00:00.000","c":"2792"}
+,{"analysis_neighborhood":"Haight Ashbury","ym":"2026-06-01T00:00:00.000","c":"1784"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2025-06-01T00:00:00.000","c":"1267"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2025-07-01T00:00:00.000","c":"3332"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2025-08-01T00:00:00.000","c":"3611"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2025-09-01T00:00:00.000","c":"3983"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2025-10-01T00:00:00.000","c":"3384"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2025-11-01T00:00:00.000","c":"2603"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2025-12-01T00:00:00.000","c":"2501"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2026-01-01T00:00:00.000","c":"3134"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2026-02-01T00:00:00.000","c":"3047"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2026-03-01T00:00:00.000","c":"3211"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2026-04-01T00:00:00.000","c":"3649"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2026-05-01T00:00:00.000","c":"3396"}
+,{"analysis_neighborhood":"Hayes Valley","ym":"2026-06-01T00:00:00.000","c":"2121"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2025-06-01T00:00:00.000","c":"436"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2025-07-01T00:00:00.000","c":"1411"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2025-08-01T00:00:00.000","c":"1367"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2025-09-01T00:00:00.000","c":"1391"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2025-10-01T00:00:00.000","c":"1202"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2025-11-01T00:00:00.000","c":"1152"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2025-12-01T00:00:00.000","c":"1159"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2026-01-01T00:00:00.000","c":"1375"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2026-02-01T00:00:00.000","c":"1151"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2026-03-01T00:00:00.000","c":"1264"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2026-04-01T00:00:00.000","c":"1273"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2026-05-01T00:00:00.000","c":"1437"}
+,{"analysis_neighborhood":"Inner Richmond","ym":"2026-06-01T00:00:00.000","c":"863"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2025-06-01T00:00:00.000","c":"534"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2025-07-01T00:00:00.000","c":"1828"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2025-08-01T00:00:00.000","c":"1771"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2025-09-01T00:00:00.000","c":"1539"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2025-10-01T00:00:00.000","c":"1555"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2025-11-01T00:00:00.000","c":"1503"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2025-12-01T00:00:00.000","c":"1210"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2026-01-01T00:00:00.000","c":"1532"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2026-02-01T00:00:00.000","c":"1232"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2026-03-01T00:00:00.000","c":"1394"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2026-04-01T00:00:00.000","c":"1197"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2026-05-01T00:00:00.000","c":"1783"}
+,{"analysis_neighborhood":"Inner Sunset","ym":"2026-06-01T00:00:00.000","c":"963"}
+,{"analysis_neighborhood":"Japantown","ym":"2025-06-01T00:00:00.000","c":"153"}
+,{"analysis_neighborhood":"Japantown","ym":"2025-07-01T00:00:00.000","c":"360"}
+,{"analysis_neighborhood":"Japantown","ym":"2025-08-01T00:00:00.000","c":"431"}
+,{"analysis_neighborhood":"Japantown","ym":"2025-09-01T00:00:00.000","c":"394"}
+,{"analysis_neighborhood":"Japantown","ym":"2025-10-01T00:00:00.000","c":"401"}
+,{"analysis_neighborhood":"Japantown","ym":"2025-11-01T00:00:00.000","c":"258"}
+,{"analysis_neighborhood":"Japantown","ym":"2025-12-01T00:00:00.000","c":"335"}
+,{"analysis_neighborhood":"Japantown","ym":"2026-01-01T00:00:00.000","c":"313"}
+,{"analysis_neighborhood":"Japantown","ym":"2026-02-01T00:00:00.000","c":"376"}
+,{"analysis_neighborhood":"Japantown","ym":"2026-03-01T00:00:00.000","c":"359"}
+,{"analysis_neighborhood":"Japantown","ym":"2026-04-01T00:00:00.000","c":"332"}
+,{"analysis_neighborhood":"Japantown","ym":"2026-05-01T00:00:00.000","c":"429"}
+,{"analysis_neighborhood":"Japantown","ym":"2026-06-01T00:00:00.000","c":"303"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2025-06-01T00:00:00.000","c":"71"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2025-07-01T00:00:00.000","c":"276"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2025-08-01T00:00:00.000","c":"350"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2025-09-01T00:00:00.000","c":"314"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2025-10-01T00:00:00.000","c":"477"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2025-11-01T00:00:00.000","c":"379"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2025-12-01T00:00:00.000","c":"319"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2026-01-01T00:00:00.000","c":"338"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2026-02-01T00:00:00.000","c":"314"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2026-03-01T00:00:00.000","c":"443"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2026-04-01T00:00:00.000","c":"418"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2026-05-01T00:00:00.000","c":"503"}
+,{"analysis_neighborhood":"Lakeshore","ym":"2026-06-01T00:00:00.000","c":"240"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2025-06-01T00:00:00.000","c":"9"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2025-07-01T00:00:00.000","c":"23"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2025-08-01T00:00:00.000","c":"10"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2025-09-01T00:00:00.000","c":"12"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2025-10-01T00:00:00.000","c":"16"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2025-11-01T00:00:00.000","c":"22"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2025-12-01T00:00:00.000","c":"12"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2026-01-01T00:00:00.000","c":"62"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2026-02-01T00:00:00.000","c":"28"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2026-03-01T00:00:00.000","c":"44"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2026-04-01T00:00:00.000","c":"34"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2026-05-01T00:00:00.000","c":"48"}
+,{"analysis_neighborhood":"Lincoln Park","ym":"2026-06-01T00:00:00.000","c":"25"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2025-06-01T00:00:00.000","c":"413"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2025-07-01T00:00:00.000","c":"1452"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2025-08-01T00:00:00.000","c":"1175"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2025-09-01T00:00:00.000","c":"1309"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2025-10-01T00:00:00.000","c":"1301"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2025-11-01T00:00:00.000","c":"1287"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2025-12-01T00:00:00.000","c":"1122"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2026-01-01T00:00:00.000","c":"1545"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2026-02-01T00:00:00.000","c":"945"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2026-03-01T00:00:00.000","c":"932"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2026-04-01T00:00:00.000","c":"1162"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2026-05-01T00:00:00.000","c":"963"}
+,{"analysis_neighborhood":"Lone Mountain/USF","ym":"2026-06-01T00:00:00.000","c":"663"}
+,{"analysis_neighborhood":"Marina","ym":"2025-06-01T00:00:00.000","c":"555"}
+,{"analysis_neighborhood":"Marina","ym":"2025-07-01T00:00:00.000","c":"1889"}
+,{"analysis_neighborhood":"Marina","ym":"2025-08-01T00:00:00.000","c":"2097"}
+,{"analysis_neighborhood":"Marina","ym":"2025-09-01T00:00:00.000","c":"1973"}
+,{"analysis_neighborhood":"Marina","ym":"2025-10-01T00:00:00.000","c":"1938"}
+,{"analysis_neighborhood":"Marina","ym":"2025-11-01T00:00:00.000","c":"1662"}
+,{"analysis_neighborhood":"Marina","ym":"2025-12-01T00:00:00.000","c":"1477"}
+,{"analysis_neighborhood":"Marina","ym":"2026-01-01T00:00:00.000","c":"1738"}
+,{"analysis_neighborhood":"Marina","ym":"2026-02-01T00:00:00.000","c":"1746"}
+,{"analysis_neighborhood":"Marina","ym":"2026-03-01T00:00:00.000","c":"1822"}
+,{"analysis_neighborhood":"Marina","ym":"2026-04-01T00:00:00.000","c":"1665"}
+,{"analysis_neighborhood":"Marina","ym":"2026-05-01T00:00:00.000","c":"1838"}
+,{"analysis_neighborhood":"Marina","ym":"2026-06-01T00:00:00.000","c":"1248"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2025-06-01T00:00:00.000","c":"21"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2025-07-01T00:00:00.000","c":"89"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2025-08-01T00:00:00.000","c":"99"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2025-09-01T00:00:00.000","c":"108"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2025-10-01T00:00:00.000","c":"108"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2025-11-01T00:00:00.000","c":"128"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2025-12-01T00:00:00.000","c":"106"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2026-01-01T00:00:00.000","c":"116"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2026-02-01T00:00:00.000","c":"98"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2026-03-01T00:00:00.000","c":"110"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2026-04-01T00:00:00.000","c":"100"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2026-05-01T00:00:00.000","c":"112"}
+,{"analysis_neighborhood":"McLaren Park","ym":"2026-06-01T00:00:00.000","c":"59"}
+,{"analysis_neighborhood":"Mission","ym":"2025-06-01T00:00:00.000","c":"4097"}
+,{"analysis_neighborhood":"Mission","ym":"2025-07-01T00:00:00.000","c":"12621"}
+,{"analysis_neighborhood":"Mission","ym":"2025-08-01T00:00:00.000","c":"13429"}
+,{"analysis_neighborhood":"Mission","ym":"2025-09-01T00:00:00.000","c":"13879"}
+,{"analysis_neighborhood":"Mission","ym":"2025-10-01T00:00:00.000","c":"12324"}
+,{"analysis_neighborhood":"Mission","ym":"2025-11-01T00:00:00.000","c":"9523"}
+,{"analysis_neighborhood":"Mission","ym":"2025-12-01T00:00:00.000","c":"10384"}
+,{"analysis_neighborhood":"Mission","ym":"2026-01-01T00:00:00.000","c":"11799"}
+,{"analysis_neighborhood":"Mission","ym":"2026-02-01T00:00:00.000","c":"9528"}
+,{"analysis_neighborhood":"Mission","ym":"2026-03-01T00:00:00.000","c":"11856"}
+,{"analysis_neighborhood":"Mission","ym":"2026-04-01T00:00:00.000","c":"11323"}
+,{"analysis_neighborhood":"Mission","ym":"2026-05-01T00:00:00.000","c":"13958"}
+,{"analysis_neighborhood":"Mission","ym":"2026-06-01T00:00:00.000","c":"8704"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2025-06-01T00:00:00.000","c":"302"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2025-07-01T00:00:00.000","c":"1009"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2025-08-01T00:00:00.000","c":"1143"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2025-09-01T00:00:00.000","c":"1125"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2025-10-01T00:00:00.000","c":"927"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2025-11-01T00:00:00.000","c":"745"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2025-12-01T00:00:00.000","c":"847"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2026-01-01T00:00:00.000","c":"823"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2026-02-01T00:00:00.000","c":"799"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2026-03-01T00:00:00.000","c":"1069"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2026-04-01T00:00:00.000","c":"1136"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2026-05-01T00:00:00.000","c":"1343"}
+,{"analysis_neighborhood":"Mission Bay","ym":"2026-06-01T00:00:00.000","c":"940"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2025-06-01T00:00:00.000","c":"1096"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2025-07-01T00:00:00.000","c":"4435"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2025-08-01T00:00:00.000","c":"4141"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2025-09-01T00:00:00.000","c":"4006"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2025-10-01T00:00:00.000","c":"2898"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2025-11-01T00:00:00.000","c":"2638"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2025-12-01T00:00:00.000","c":"2790"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2026-01-01T00:00:00.000","c":"3443"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2026-02-01T00:00:00.000","c":"2846"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2026-03-01T00:00:00.000","c":"3306"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2026-04-01T00:00:00.000","c":"2999"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2026-05-01T00:00:00.000","c":"3017"}
+,{"analysis_neighborhood":"Nob Hill","ym":"2026-06-01T00:00:00.000","c":"2050"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2025-06-01T00:00:00.000","c":"362"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2025-07-01T00:00:00.000","c":"1388"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2025-08-01T00:00:00.000","c":"1544"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2025-09-01T00:00:00.000","c":"1550"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2025-10-01T00:00:00.000","c":"1450"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2025-11-01T00:00:00.000","c":"1278"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2025-12-01T00:00:00.000","c":"1228"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2026-01-01T00:00:00.000","c":"1279"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2026-02-01T00:00:00.000","c":"1230"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2026-03-01T00:00:00.000","c":"1424"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2026-04-01T00:00:00.000","c":"1271"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2026-05-01T00:00:00.000","c":"1434"}
+,{"analysis_neighborhood":"Noe Valley","ym":"2026-06-01T00:00:00.000","c":"1093"}
+,{"analysis_neighborhood":"North Beach","ym":"2025-06-01T00:00:00.000","c":"405"}
+,{"analysis_neighborhood":"North Beach","ym":"2025-07-01T00:00:00.000","c":"1167"}
+,{"analysis_neighborhood":"North Beach","ym":"2025-08-01T00:00:00.000","c":"1420"}
+,{"analysis_neighborhood":"North Beach","ym":"2025-09-01T00:00:00.000","c":"1138"}
+,{"analysis_neighborhood":"North Beach","ym":"2025-10-01T00:00:00.000","c":"1030"}
+,{"analysis_neighborhood":"North Beach","ym":"2025-11-01T00:00:00.000","c":"974"}
+,{"analysis_neighborhood":"North Beach","ym":"2025-12-01T00:00:00.000","c":"948"}
+,{"analysis_neighborhood":"North Beach","ym":"2026-01-01T00:00:00.000","c":"1178"}
+,{"analysis_neighborhood":"North Beach","ym":"2026-02-01T00:00:00.000","c":"942"}
+,{"analysis_neighborhood":"North Beach","ym":"2026-03-01T00:00:00.000","c":"1254"}
+,{"analysis_neighborhood":"North Beach","ym":"2026-04-01T00:00:00.000","c":"947"}
+,{"analysis_neighborhood":"North Beach","ym":"2026-05-01T00:00:00.000","c":"1113"}
+,{"analysis_neighborhood":"North Beach","ym":"2026-06-01T00:00:00.000","c":"684"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2025-06-01T00:00:00.000","c":"325"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2025-07-01T00:00:00.000","c":"1158"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2025-08-01T00:00:00.000","c":"1357"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2025-09-01T00:00:00.000","c":"1309"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2025-10-01T00:00:00.000","c":"1343"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2025-11-01T00:00:00.000","c":"1194"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2025-12-01T00:00:00.000","c":"1156"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2026-01-01T00:00:00.000","c":"1339"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2026-02-01T00:00:00.000","c":"1018"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2026-03-01T00:00:00.000","c":"1187"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2026-04-01T00:00:00.000","c":"1121"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2026-05-01T00:00:00.000","c":"1322"}
+,{"analysis_neighborhood":"Oceanview/Merced/Ingleside","ym":"2026-06-01T00:00:00.000","c":"726"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2025-06-01T00:00:00.000","c":"378"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2025-07-01T00:00:00.000","c":"1362"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2025-08-01T00:00:00.000","c":"1615"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2025-09-01T00:00:00.000","c":"1284"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2025-10-01T00:00:00.000","c":"1268"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2025-11-01T00:00:00.000","c":"1087"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2025-12-01T00:00:00.000","c":"1208"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2026-01-01T00:00:00.000","c":"1182"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2026-02-01T00:00:00.000","c":"1077"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2026-03-01T00:00:00.000","c":"1210"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2026-04-01T00:00:00.000","c":"1004"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2026-05-01T00:00:00.000","c":"1236"}
+,{"analysis_neighborhood":"Outer Mission","ym":"2026-06-01T00:00:00.000","c":"793"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2025-06-01T00:00:00.000","c":"779"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2025-07-01T00:00:00.000","c":"2656"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2025-08-01T00:00:00.000","c":"3099"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2025-09-01T00:00:00.000","c":"2656"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2025-10-01T00:00:00.000","c":"2889"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2025-11-01T00:00:00.000","c":"1968"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2025-12-01T00:00:00.000","c":"1749"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2026-01-01T00:00:00.000","c":"2087"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2026-02-01T00:00:00.000","c":"1812"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2026-03-01T00:00:00.000","c":"2030"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2026-04-01T00:00:00.000","c":"2079"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2026-05-01T00:00:00.000","c":"2302"}
+,{"analysis_neighborhood":"Outer Richmond","ym":"2026-06-01T00:00:00.000","c":"1423"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2025-06-01T00:00:00.000","c":"543"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2025-07-01T00:00:00.000","c":"1654"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2025-08-01T00:00:00.000","c":"1782"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2025-09-01T00:00:00.000","c":"1591"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2025-10-01T00:00:00.000","c":"1671"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2025-11-01T00:00:00.000","c":"1322"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2025-12-01T00:00:00.000","c":"1399"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2026-01-01T00:00:00.000","c":"1799"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2026-02-01T00:00:00.000","c":"1324"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2026-03-01T00:00:00.000","c":"1504"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2026-04-01T00:00:00.000","c":"1325"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2026-05-01T00:00:00.000","c":"1471"}
+,{"analysis_neighborhood":"Pacific Heights","ym":"2026-06-01T00:00:00.000","c":"883"}
+,{"analysis_neighborhood":"Portola","ym":"2025-06-01T00:00:00.000","c":"381"}
+,{"analysis_neighborhood":"Portola","ym":"2025-07-01T00:00:00.000","c":"1119"}
+,{"analysis_neighborhood":"Portola","ym":"2025-08-01T00:00:00.000","c":"1207"}
+,{"analysis_neighborhood":"Portola","ym":"2025-09-01T00:00:00.000","c":"1102"}
+,{"analysis_neighborhood":"Portola","ym":"2025-10-01T00:00:00.000","c":"1093"}
+,{"analysis_neighborhood":"Portola","ym":"2025-11-01T00:00:00.000","c":"1343"}
+,{"analysis_neighborhood":"Portola","ym":"2025-12-01T00:00:00.000","c":"1152"}
+,{"analysis_neighborhood":"Portola","ym":"2026-01-01T00:00:00.000","c":"1365"}
+,{"analysis_neighborhood":"Portola","ym":"2026-02-01T00:00:00.000","c":"1178"}
+,{"analysis_neighborhood":"Portola","ym":"2026-03-01T00:00:00.000","c":"1153"}
+,{"analysis_neighborhood":"Portola","ym":"2026-04-01T00:00:00.000","c":"913"}
+,{"analysis_neighborhood":"Portola","ym":"2026-05-01T00:00:00.000","c":"1007"}
+,{"analysis_neighborhood":"Portola","ym":"2026-06-01T00:00:00.000","c":"647"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2025-06-01T00:00:00.000","c":"312"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2025-07-01T00:00:00.000","c":"788"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2025-08-01T00:00:00.000","c":"898"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2025-09-01T00:00:00.000","c":"968"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2025-10-01T00:00:00.000","c":"1052"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2025-11-01T00:00:00.000","c":"1032"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2025-12-01T00:00:00.000","c":"862"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2026-01-01T00:00:00.000","c":"1086"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2026-02-01T00:00:00.000","c":"861"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2026-03-01T00:00:00.000","c":"1010"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2026-04-01T00:00:00.000","c":"1184"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2026-05-01T00:00:00.000","c":"1079"}
+,{"analysis_neighborhood":"Potrero Hill","ym":"2026-06-01T00:00:00.000","c":"711"}
+,{"analysis_neighborhood":"Presidio","ym":"2025-06-01T00:00:00.000","c":"4"}
+,{"analysis_neighborhood":"Presidio","ym":"2025-07-01T00:00:00.000","c":"88"}
+,{"analysis_neighborhood":"Presidio","ym":"2025-08-01T00:00:00.000","c":"69"}
+,{"analysis_neighborhood":"Presidio","ym":"2025-09-01T00:00:00.000","c":"100"}
+,{"analysis_neighborhood":"Presidio","ym":"2025-10-01T00:00:00.000","c":"71"}
+,{"analysis_neighborhood":"Presidio","ym":"2025-11-01T00:00:00.000","c":"50"}
+,{"analysis_neighborhood":"Presidio","ym":"2025-12-01T00:00:00.000","c":"39"}
+,{"analysis_neighborhood":"Presidio","ym":"2026-01-01T00:00:00.000","c":"62"}
+,{"analysis_neighborhood":"Presidio","ym":"2026-02-01T00:00:00.000","c":"54"}
+,{"analysis_neighborhood":"Presidio","ym":"2026-03-01T00:00:00.000","c":"65"}
+,{"analysis_neighborhood":"Presidio","ym":"2026-04-01T00:00:00.000","c":"97"}
+,{"analysis_neighborhood":"Presidio","ym":"2026-05-01T00:00:00.000","c":"66"}
+,{"analysis_neighborhood":"Presidio","ym":"2026-06-01T00:00:00.000","c":"30"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2025-06-01T00:00:00.000","c":"213"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2025-07-01T00:00:00.000","c":"638"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2025-08-01T00:00:00.000","c":"593"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2025-09-01T00:00:00.000","c":"686"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2025-10-01T00:00:00.000","c":"644"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2025-11-01T00:00:00.000","c":"616"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2025-12-01T00:00:00.000","c":"532"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2026-01-01T00:00:00.000","c":"577"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2026-02-01T00:00:00.000","c":"487"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2026-03-01T00:00:00.000","c":"466"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2026-04-01T00:00:00.000","c":"495"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2026-05-01T00:00:00.000","c":"511"}
+,{"analysis_neighborhood":"Presidio Heights","ym":"2026-06-01T00:00:00.000","c":"408"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2025-06-01T00:00:00.000","c":"427"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2025-07-01T00:00:00.000","c":"1399"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2025-08-01T00:00:00.000","c":"1617"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2025-09-01T00:00:00.000","c":"1585"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2025-10-01T00:00:00.000","c":"1435"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2025-11-01T00:00:00.000","c":"1076"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2025-12-01T00:00:00.000","c":"1093"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2026-01-01T00:00:00.000","c":"1176"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2026-02-01T00:00:00.000","c":"1017"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2026-03-01T00:00:00.000","c":"1232"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2026-04-01T00:00:00.000","c":"1281"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2026-05-01T00:00:00.000","c":"1196"}
+,{"analysis_neighborhood":"Russian Hill","ym":"2026-06-01T00:00:00.000","c":"887"}
+,{"analysis_neighborhood":"Seacliff","ym":"2025-06-01T00:00:00.000","c":"26"}
+,{"analysis_neighborhood":"Seacliff","ym":"2025-07-01T00:00:00.000","c":"70"}
+,{"analysis_neighborhood":"Seacliff","ym":"2025-08-01T00:00:00.000","c":"98"}
+,{"analysis_neighborhood":"Seacliff","ym":"2025-09-01T00:00:00.000","c":"84"}
+,{"analysis_neighborhood":"Seacliff","ym":"2025-10-01T00:00:00.000","c":"79"}
+,{"analysis_neighborhood":"Seacliff","ym":"2025-11-01T00:00:00.000","c":"122"}
+,{"analysis_neighborhood":"Seacliff","ym":"2025-12-01T00:00:00.000","c":"83"}
+,{"analysis_neighborhood":"Seacliff","ym":"2026-01-01T00:00:00.000","c":"111"}
+,{"analysis_neighborhood":"Seacliff","ym":"2026-02-01T00:00:00.000","c":"93"}
+,{"analysis_neighborhood":"Seacliff","ym":"2026-03-01T00:00:00.000","c":"96"}
+,{"analysis_neighborhood":"Seacliff","ym":"2026-04-01T00:00:00.000","c":"55"}
+,{"analysis_neighborhood":"Seacliff","ym":"2026-05-01T00:00:00.000","c":"51"}
+,{"analysis_neighborhood":"Seacliff","ym":"2026-06-01T00:00:00.000","c":"48"}
+,{"analysis_neighborhood":"South of Market","ym":"2025-06-01T00:00:00.000","c":"1497"}
+,{"analysis_neighborhood":"South of Market","ym":"2025-07-01T00:00:00.000","c":"4923"}
+,{"analysis_neighborhood":"South of Market","ym":"2025-08-01T00:00:00.000","c":"4848"}
+,{"analysis_neighborhood":"South of Market","ym":"2025-09-01T00:00:00.000","c":"5333"}
+,{"analysis_neighborhood":"South of Market","ym":"2025-10-01T00:00:00.000","c":"4738"}
+,{"analysis_neighborhood":"South of Market","ym":"2025-11-01T00:00:00.000","c":"4130"}
+,{"analysis_neighborhood":"South of Market","ym":"2025-12-01T00:00:00.000","c":"4263"}
+,{"analysis_neighborhood":"South of Market","ym":"2026-01-01T00:00:00.000","c":"4376"}
+,{"analysis_neighborhood":"South of Market","ym":"2026-02-01T00:00:00.000","c":"3974"}
+,{"analysis_neighborhood":"South of Market","ym":"2026-03-01T00:00:00.000","c":"4960"}
+,{"analysis_neighborhood":"South of Market","ym":"2026-04-01T00:00:00.000","c":"4381"}
+,{"analysis_neighborhood":"South of Market","ym":"2026-05-01T00:00:00.000","c":"5048"}
+,{"analysis_neighborhood":"South of Market","ym":"2026-06-01T00:00:00.000","c":"3649"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2025-06-01T00:00:00.000","c":"934"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2025-07-01T00:00:00.000","c":"2693"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2025-08-01T00:00:00.000","c":"4215"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2025-09-01T00:00:00.000","c":"2770"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2025-10-01T00:00:00.000","c":"2977"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2025-11-01T00:00:00.000","c":"2826"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2025-12-01T00:00:00.000","c":"2537"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2026-01-01T00:00:00.000","c":"2986"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2026-02-01T00:00:00.000","c":"2143"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2026-03-01T00:00:00.000","c":"2840"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2026-04-01T00:00:00.000","c":"2171"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2026-05-01T00:00:00.000","c":"2649"}
+,{"analysis_neighborhood":"Sunset/Parkside","ym":"2026-06-01T00:00:00.000","c":"1640"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2025-06-01T00:00:00.000","c":"1355"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2025-07-01T00:00:00.000","c":"4210"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2025-08-01T00:00:00.000","c":"4524"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2025-09-01T00:00:00.000","c":"4190"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2025-10-01T00:00:00.000","c":"4525"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2025-11-01T00:00:00.000","c":"3521"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2025-12-01T00:00:00.000","c":"3617"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2026-01-01T00:00:00.000","c":"3786"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2026-02-01T00:00:00.000","c":"3455"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2026-03-01T00:00:00.000","c":"4523"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2026-04-01T00:00:00.000","c":"4541"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2026-05-01T00:00:00.000","c":"4835"}
+,{"analysis_neighborhood":"Tenderloin","ym":"2026-06-01T00:00:00.000","c":"2938"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2025-06-01T00:00:00.000","c":"18"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2025-07-01T00:00:00.000","c":"125"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2025-08-01T00:00:00.000","c":"165"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2025-09-01T00:00:00.000","c":"84"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2025-10-01T00:00:00.000","c":"62"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2025-11-01T00:00:00.000","c":"40"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2025-12-01T00:00:00.000","c":"61"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2026-01-01T00:00:00.000","c":"63"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2026-02-01T00:00:00.000","c":"36"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2026-03-01T00:00:00.000","c":"85"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2026-04-01T00:00:00.000","c":"84"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2026-05-01T00:00:00.000","c":"56"}
+,{"analysis_neighborhood":"Treasure Island","ym":"2026-06-01T00:00:00.000","c":"61"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2025-06-01T00:00:00.000","c":"78"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2025-07-01T00:00:00.000","c":"260"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2025-08-01T00:00:00.000","c":"388"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2025-09-01T00:00:00.000","c":"342"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2025-10-01T00:00:00.000","c":"296"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2025-11-01T00:00:00.000","c":"219"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2025-12-01T00:00:00.000","c":"240"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2026-01-01T00:00:00.000","c":"232"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2026-02-01T00:00:00.000","c":"247"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2026-03-01T00:00:00.000","c":"264"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2026-04-01T00:00:00.000","c":"296"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2026-05-01T00:00:00.000","c":"442"}
+,{"analysis_neighborhood":"Twin Peaks","ym":"2026-06-01T00:00:00.000","c":"193"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2025-06-01T00:00:00.000","c":"175"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2025-07-01T00:00:00.000","c":"631"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2025-08-01T00:00:00.000","c":"667"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2025-09-01T00:00:00.000","c":"631"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2025-10-01T00:00:00.000","c":"754"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2025-11-01T00:00:00.000","c":"636"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2025-12-01T00:00:00.000","c":"649"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2026-01-01T00:00:00.000","c":"663"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2026-02-01T00:00:00.000","c":"571"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2026-03-01T00:00:00.000","c":"458"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2026-04-01T00:00:00.000","c":"529"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2026-05-01T00:00:00.000","c":"451"}
+,{"analysis_neighborhood":"Visitacion Valley","ym":"2026-06-01T00:00:00.000","c":"289"}
+,{"analysis_neighborhood":"Western Addition","ym":"2025-06-01T00:00:00.000","c":"836"}
+,{"analysis_neighborhood":"Western Addition","ym":"2025-07-01T00:00:00.000","c":"2500"}
+,{"analysis_neighborhood":"Western Addition","ym":"2025-08-01T00:00:00.000","c":"2548"}
+,{"analysis_neighborhood":"Western Addition","ym":"2025-09-01T00:00:00.000","c":"2308"}
+,{"analysis_neighborhood":"Western Addition","ym":"2025-10-01T00:00:00.000","c":"2094"}
+,{"analysis_neighborhood":"Western Addition","ym":"2025-11-01T00:00:00.000","c":"1550"}
+,{"analysis_neighborhood":"Western Addition","ym":"2025-12-01T00:00:00.000","c":"1712"}
+,{"analysis_neighborhood":"Western Addition","ym":"2026-01-01T00:00:00.000","c":"1795"}
+,{"analysis_neighborhood":"Western Addition","ym":"2026-02-01T00:00:00.000","c":"1456"}
+,{"analysis_neighborhood":"Western Addition","ym":"2026-03-01T00:00:00.000","c":"1825"}
+,{"analysis_neighborhood":"Western Addition","ym":"2026-04-01T00:00:00.000","c":"1766"}
+,{"analysis_neighborhood":"Western Addition","ym":"2026-05-01T00:00:00.000","c":"1989"}
+,{"analysis_neighborhood":"Western Addition","ym":"2026-06-01T00:00:00.000","c":"1166"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2025-06-01T00:00:00.000","c":"376"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2025-07-01T00:00:00.000","c":"1601"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2025-08-01T00:00:00.000","c":"2134"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2025-09-01T00:00:00.000","c":"1823"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2025-10-01T00:00:00.000","c":"1979"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2025-11-01T00:00:00.000","c":"1472"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2025-12-01T00:00:00.000","c":"1486"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2026-01-01T00:00:00.000","c":"1930"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2026-02-01T00:00:00.000","c":"1084"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2026-03-01T00:00:00.000","c":"1375"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2026-04-01T00:00:00.000","c":"1409"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2026-05-01T00:00:00.000","c":"1441"}
+,{"analysis_neighborhood":"West of Twin Peaks","ym":"2026-06-01T00:00:00.000","c":"808"}
+,{"ym":"2025-06-01T00:00:00.000","c":"243"}
+,{"ym":"2025-07-01T00:00:00.000","c":"925"}
+,{"ym":"2025-08-01T00:00:00.000","c":"962"}
+,{"ym":"2025-09-01T00:00:00.000","c":"1002"}
+,{"ym":"2025-10-01T00:00:00.000","c":"936"}
+,{"ym":"2025-11-01T00:00:00.000","c":"825"}
+,{"ym":"2025-12-01T00:00:00.000","c":"910"}
+,{"ym":"2026-01-01T00:00:00.000","c":"962"}
+,{"ym":"2026-02-01T00:00:00.000","c":"882"}
+,{"ym":"2026-03-01T00:00:00.000","c":"1076"}
+,{"ym":"2026-04-01T00:00:00.000","c":"928"}
+,{"ym":"2026-05-01T00:00:00.000","c":"972"}
+,{"ym":"2026-06-01T00:00:00.000","c":"627"}]

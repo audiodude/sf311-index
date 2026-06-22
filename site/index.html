@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+<title>The San Francisco 311 Index — Official Standings</title>
+<meta name="description" content="A per-capita ranking of San Francisco's neighborhoods by 311 complaint volume. Deadpan civic analysis." />
+<link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+<meta property="og:title" content="The San Francisco 311 Index" />
+<meta property="og:description" content="A per-capita ranking of San Francisco's neighborhoods by 311 complaint volume. Presented without comment." />
+<meta name="theme-color" content="#f4f1ea" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+<link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#leaderboard">Skip to standings</a>
+
+<!-- ── Masthead ───────────────────────────────────────────── -->
+<header class="masthead" role="banner">
+  <div class="wrap">
+    <p class="masthead__eyebrow" data-meta="dateline">An Official Civic Index · Fiscal Year ending June 2026</p>
+    <h1 class="masthead__title">The San&nbsp;Francisco 311&nbsp;Index</h1>
+    <p class="masthead__standfirst">
+      A definitive, per-capita ranking of the city's neighborhoods by their volume of complaints
+      to municipal authorities. Presented without comment.
+    </p>
+    <p class="masthead__stat" data-meta="headline">Compiling the record&hellip;</p>
+  </div>
+</header>
+
+<!-- ── Control bar ────────────────────────────────────────── -->
+<div class="controls" role="region" aria-label="Map controls">
+  <div class="wrap controls__inner">
+    <div class="seg" role="group" aria-label="Geography">
+      <span class="seg__label">Geography</span>
+      <button class="seg__btn is-active" data-geo="neighborhood" aria-pressed="true">Neighborhoods</button>
+      <button class="seg__btn" data-geo="district" aria-pressed="false">Supervisor&nbsp;Districts</button>
+    </div>
+    <p class="controls__metric">Ranked by complaints per&nbsp;1,000&nbsp;residents</p>
+  </div>
+</div>
+
+<!-- ── Stage: map + dossier + leaderboard ─────────────────── -->
+<main class="wrap stage" id="main">
+  <section class="map-col" aria-label="Map of complaint intensity">
+    <div class="map-shell">
+      <div id="map"></div>
+      <div class="legend" id="legend" aria-hidden="true"></div>
+      <div class="map-tooltip" id="tooltip" hidden></div>
+    </div>
+
+    <section class="board" id="leaderboard" aria-label="Official standings">
+      <div class="board__head">
+        <h2 class="board__title">Official Standings</h2>
+        <label class="board__sort">
+          Sort
+          <select id="sort">
+            <option value="perCapita">Worst per capita</option>
+            <option value="total">Most complaints (raw)</option>
+            <option value="population">Largest population</option>
+          </select>
+        </label>
+      </div>
+      <ol class="board__list" id="board-list"></ol>
+      <div class="board__dq" id="board-disqualified" hidden></div>
+    </section>
+  </section>
+
+  <!-- Dossier: right rail on desktop, bottom sheet on mobile -->
+  <aside class="dossier" id="dossier" aria-live="polite">
+    <div class="dossier__empty" id="dossier-empty">
+      <p>Select a region on the map or in the standings to open its case file.</p>
+    </div>
+    <article class="dossier__card" id="dossier-card" hidden></article>
+  </aside>
+</main>
+
+<!-- ── Methodology ────────────────────────────────────────── -->
+<footer class="method" id="method">
+  <div class="wrap">
+    <h2 class="method__title">Methodology &amp; Notes</h2>
+    <div class="method__body" data-meta="method"></div>
+    <p class="method__caveat">
+      This index makes no attempt to account for the possibility that calling 311 frequently is a
+      sign of civic engagement rather than civic decay. The authors consider this beyond scope.
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>
