@@ -12,15 +12,39 @@ every neighborhood, is that the sidewalk is dirty.
 - Population (per-capita denominator): U.S. Census / ACS 2019–2023.
 - Parks (<500 residents) are disqualified — dividing thousands of calls by ~50 residents is meaningless. Quotes are filtered to infrastructure/aesthetics only.
 
-## Run
+## Develop
+
+Static site, no build step — edit `site/` directly (see Layout below). Rebuild `site/data/`
+from the live DataSF API when the underlying data needs refreshing:
 
 ```bash
-cd site && python3 -m http.server 8311   # → localhost:8311
+node derive.js && node fetch_district_quotes.js && node assemble.js
 ```
 
-Static site, no build. Rebuild data: `node derive.js && node fetch_district_quotes.js && node assemble.js` → `site/data/`.
+## Preview
 
-Deploy: `./deploy.sh` (Cloudflare Pages; needs a CF API token in env or `~/.secrets`).
+Local edit-run-debug loop — serve `site/` and reload the browser as you edit:
+
+```bash
+cd site && python3 -m http.server 8311   # → http://localhost:8311
+```
+
+Or emulate the Cloudflare Pages runtime locally:
+
+```bash
+npx wrangler@3 pages dev site            # → http://localhost:8788
+```
+
+## Deploy
+
+Production → https://311.audiodude.xyz :
+
+```bash
+./deploy.sh
+```
+
+Needs a Cloudflare API token with `Pages:Edit`, read from `$CLOUDFLARE_API_TOKEN`, else
+`$CF_API_TOKEN`, else `~/.secrets`. Wrangler is pinned to `@3` (v4 requires Node 22).
 
 ## Layout
 
@@ -28,3 +52,7 @@ Deploy: `./deploy.sh` (Cloudflare Pages; needs a CF API token in env or `~/.secr
 - `site/css/styles.css` — all visuals, behind `:root` tokens (incl. the choropleth ramp).
 - `site/js/` — interaction layer: `map.js` (MapLibre choropleth), `app.js`, `data.js`.
 - `derive.js` / `fetch_district_quotes.js` / `assemble.js` — the data pipeline.
+
+## License
+
+Code: [MIT](./LICENSE). Content/site: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). 311 data: City & County of San Francisco (DataSF).
