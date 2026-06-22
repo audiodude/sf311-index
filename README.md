@@ -20,6 +20,8 @@ cd site && python3 -m http.server 8311   # → localhost:8311
 
 Static site, no build. Rebuild data: `node derive.js && node fetch_district_quotes.js && node assemble.js` → `site/data/`.
 
+Deploy: `./deploy.sh` (Cloudflare Pages; needs a CF API token in env or `~/.secrets`).
+
 ## Layout
 
 - `site/` — the deployable static site.
